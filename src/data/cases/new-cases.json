@@ -151,14 +151,14 @@
     "npcId": "citizen-003",
     "requiredRank": "auxiliary",
     "difficulty": "easy",
-    "tags": ["simplificación", "trámites", "SNAP", "eficiencia"],
+    "tags": ["simplificación", "trámites", "Secretaría General de la Administración Pública", "eficiencia"],
     "options": [
       {
         "id": "NV004-A",
         "text": "La simplificación es un mandato legal: hay que eliminar requisitos innecesarios y duplicados",
         "delta": { "citizenSatisfaction": 16, "legality": 12, "institutionalReputation": 10 },
         "xpReward": 50,
-        "educationalFeedback": "✅ Correcto. La Ley de Optimización y Eficiencia de Trámites Administrativos obliga a simplificar y eliminar requisitos innecesarios. El SNAP impulsa la política de cero papeles y de no pedir documentos que el Estado ya tiene.",
+        "educationalFeedback": "✅ Correcto. La Ley de Optimización y Eficiencia de Trámites Administrativos obliga a simplificar y eliminar requisitos innecesarios. La Secretaría General de la Administración Pública impulsa la política de cero papeles y de no pedir documentos que el Estado ya tiene.",
         "isCorrect": true,
         "legalReference": "Ley de Optimización y Eficiencia de Trámites Administrativos Art. 3, COA Art. 42"
       },
@@ -178,7 +178,7 @@
         "xpReward": 15,
         "educationalFeedback": "⚠️ Digitalizar un trámite ineficiente solo traslada la complejidad a la pantalla. La regla es primero simplificar, luego digitalizar. Digitalizar el desorden produce desorden digital.",
         "isCorrect": false,
-        "legalReference": "SNAP Guía de Simplificación de Trámites"
+        "legalReference": "Secretaría General de la Administración Pública Guía de Simplificación de Trámites"
       },
       {
         "id": "NV004-D",
@@ -350,9 +350,9 @@
         "text": "Proponer publicar una carta de servicios con requisitos, plazos y costos de cada trámite",
         "delta": { "citizenSatisfaction": 16, "legality": 12, "institutionalReputation": 14 },
         "xpReward": 50,
-        "educationalFeedback": "✅ Correcto. La carta de servicios o catálogo de trámites informa al ciudadano de forma clara y uniforme. La Ley de Optimización de Trámites y el SNAP exigen publicar requisitos y plazos para dar certeza y evitar la discrecionalidad.",
+        "educationalFeedback": "✅ Correcto. La carta de servicios o catálogo de trámites informa al ciudadano de forma clara y uniforme. La Ley de Optimización de Trámites y la Secretaría General de la Administración Pública exigen publicar requisitos y plazos para dar certeza y evitar la discrecionalidad.",
         "isCorrect": true,
-        "legalReference": "Ley de Optimización de Trámites Art. 8, SNAP"
+        "legalReference": "Ley de Optimización de Trámites Art. 8, Secretaría General de la Administración Pública"
       },
       {
         "id": "NV008-B",
@@ -379,7 +379,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ Excelente. La plataforma Gob.ec centraliza los trámites del Estado ecuatoriano. Registrar y mantener actualizados los trámites ahí garantiza información uniforme, accesible y verificable a nivel nacional.",
         "isCorrect": true,
-        "legalReference": "Ley de Optimización de Trámites, Gob.ec, SNAP"
+        "legalReference": "Ley de Optimización de Trámites, Gob.ec, Secretaría General de la Administración Pública"
       }
     ]
   },
@@ -425,9 +425,9 @@
         "text": "Resolverlo rápido y proponer rediseñar el proceso para que todos los casos se atiendan en un día",
         "delta": { "citizenSatisfaction": 18, "legality": 12, "institutionalReputation": 14 },
         "xpReward": 55,
-        "educationalFeedback": "✅ Excelente. La mejora continua de procesos (gestión por procesos del SNAP) busca eliminar tiempos muertos. Rediseñar el flujo para que todos se beneficien es la aplicación práctica del principio de eficiencia.",
+        "educationalFeedback": "✅ Excelente. La mejora continua de procesos (gestión por procesos de la Secretaría General de la Administración Pública) busca eliminar tiempos muertos. Rediseñar el flujo para que todos se beneficien es la aplicación práctica del principio de eficiencia.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 227, SNAP Gestión por Procesos"
+        "legalReference": "Constitución Art. 227, Secretaría General de la Administración Pública Gestión por Procesos"
       }
     ]
   },
@@ -619,7 +619,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ Excelente. Los telecentros, infocentros y puntos de atención asistida son estrategias probadas para cerrar la brecha digital. Combinan el canal en línea con apoyo presencial y formación, garantizando inclusión.",
         "isCorrect": true,
-        "legalReference": "Plan Nacional de Gobierno Digital, Infocentros MINTEL"
+        "legalReference": "Plan Nacional de Gobierno Digital, Infocentros Ministerio de Infraestructura y Tecnología"
       }
     ]
   },
@@ -688,7 +688,7 @@
         "xpReward": 50,
         "educationalFeedback": "✅ Correcto. La interoperabilidad permite que los sistemas del Estado se comuniquen entre sí. Ecuador tiene la PIDE (Plataforma de Interoperabilidad del Estado). El principio 'once-only' establece que el ciudadano no debe entregar lo que el Estado ya tiene.",
         "isCorrect": true,
-        "legalReference": "MINTEL - PIDE, COA Art. 42"
+        "legalReference": "Ministerio de Infraestructura y Tecnología - PIDE, COA Art. 42"
       },
       {
         "id": "NV015-B",
@@ -715,7 +715,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ Excelente. Integrar los servicios a la PIDE permite verificar datos en línea sin pedir documentos físicos. Estonia (X-Road) y Uruguay son referentes mundiales de este modelo de interoperabilidad.",
         "isCorrect": true,
-        "legalReference": "MINTEL - PIDE, X-Road Estonia, COA Art. 42"
+        "legalReference": "Ministerio de Infraestructura y Tecnología - PIDE, X-Road Estonia, COA Art. 42"
       }
     ]
   },
@@ -736,7 +736,7 @@
         "xpReward": 60,
         "educationalFeedback": "✅ Correcto. La Nueva Gestión Pública (NGP) introduce indicadores de resultado e impacto, pero el principio de legalidad sigue siendo el marco. Eficiencia y legalidad no se oponen: una buena gestión es legal Y eficaz.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 227, SENPLADES Gestión por Resultados"
+        "legalReference": "Constitución Art. 227, Secretaría Nacional de Planificación Gestión por Resultados"
       },
       {
         "id": "NV016-B",
@@ -763,7 +763,7 @@
         "xpReward": 65,
         "educationalFeedback": "✅ Excelente. Los mejores sistemas de gestión por resultados incluyen indicadores de eficacia, eficiencia y cumplimiento normativo. Así se garantiza que mejorar resultados no signifique sacrificar la legalidad ni la integridad.",
         "isCorrect": true,
-        "legalReference": "SENPLADES Gestión por Resultados, Constitución Art. 227"
+        "legalReference": "Secretaría Nacional de Planificación Gestión por Resultados, Constitución Art. 227"
       }
     ]
   },
@@ -880,7 +880,7 @@
         "xpReward": 60,
         "educationalFeedback": "✅ Correcto. Las descargas son un indicador de actividad, no de impacto. Lo que importa es si el servicio resuelve el problema: baches reparados, tiempos de respuesta y satisfacción. La evaluación debe medir resultados, no solo uso.",
         "isCorrect": true,
-        "legalReference": "SENPLADES Gestión por Resultados, Modelo de Gobierno Digital"
+        "legalReference": "Secretaría Nacional de Planificación Gestión por Resultados, Modelo de Gobierno Digital"
       },
       {
         "id": "NV019-B",
@@ -907,7 +907,7 @@
         "xpReward": 65,
         "educationalFeedback": "✅ Excelente. El diseño de servicios públicos centrado en el ciudadano usa indicadores de impacto, retroalimentación continua y mejora iterativa. Medir, aprender y ajustar es la base del gobierno digital maduro.",
         "isCorrect": true,
-        "legalReference": "SENPLADES, Diseño de Servicios Centrado en el Ciudadano"
+        "legalReference": "Secretaría Nacional de Planificación, Diseño de Servicios Centrado en el Ciudadano"
       }
     ]
   },
@@ -1339,7 +1339,7 @@
         "xpReward": 65,
         "educationalFeedback": "✅ Excelente. Ecuador ya tiene los componentes equivalentes (Gob.ec, PIDE, identidad digital). Aprender del éxito colombiano significa darles continuidad como política de Estado, no reiniciar con cada gobierno. La sostenibilidad institucional es el factor decisivo.",
         "isCorrect": true,
-        "legalReference": "Gob.ec, MINTEL - PIDE, CEPAL, Colombia GOV.CO"
+        "legalReference": "Gob.ec, Ministerio de Infraestructura y Tecnología - PIDE, CEPAL, Colombia GOV.CO"
       }
     ]
   },
@@ -1435,7 +1435,7 @@
         "xpReward": 65,
         "educationalFeedback": "✅ Excelente. La forma correcta de mejorar un indicador es mejorar el proceso real, no falsear el dato. Identificar cuellos de botella y rediseñar el flujo sube la eficiencia de verdad, beneficiando al ciudadano.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 227, SNAP Gestión por Procesos"
+        "legalReference": "Constitución Art. 227, Secretaría General de la Administración Pública Gestión por Procesos"
       }
     ]
   },
@@ -1840,7 +1840,7 @@
         "xpReward": 75,
         "educationalFeedback": "✅ Correcto. La política pública basada en evidencia sigue un ciclo: diagnóstico con datos, revisión de qué ha funcionado en otros lugares, diseño, pilotaje, evaluación de impacto y escalamiento. Esto evita el desperdicio de recursos en soluciones mediáticas sin sustento.",
         "isCorrect": true,
-        "legalReference": "SENPLADES Ciclo de Política Pública, Constitución Art. 280"
+        "legalReference": "Secretaría Nacional de Planificación Ciclo de Política Pública, Constitución Art. 280"
       },
       {
         "id": "NV039-B",
@@ -1849,7 +1849,7 @@
         "xpReward": 0,
         "educationalFeedback": "❌ Implementar soluciones sin sustento técnico desperdicia recursos y suele fracasar. El rol técnico es aportar evidencia, no validar decisiones políticas sin fundamento. La política pública debe basarse en evidencia, no en titulares.",
         "isCorrect": false,
-        "legalReference": "Constitución Art. 280, SENPLADES"
+        "legalReference": "Constitución Art. 280, Secretaría Nacional de Planificación"
       },
       {
         "id": "NV039-C",
@@ -1858,7 +1858,7 @@
         "xpReward": 20,
         "educationalFeedback": "⚠️ La evidencia internacional es útil, pero sin diagnóstico de las causas locales de la deserción (que pueden diferir), la política puede no funcionar. El contexto importa: hay que adaptar, no trasplantar.",
         "isCorrect": false,
-        "legalReference": "SENPLADES Ciclo de Política Pública"
+        "legalReference": "Secretaría Nacional de Planificación Ciclo de Política Pública"
       },
       {
         "id": "NV039-D",
@@ -1867,7 +1867,7 @@
         "xpReward": 80,
         "educationalFeedback": "✅ Excelente. Lo más completo: diagnóstico riguroso, evidencia comparada adaptada al contexto, co-diseño participativo con docentes, estudiantes y familias (quienes conocen el problema), pilotaje y evaluación de impacto. Esta combinación de evidencia y participación produce políticas legítimas y efectivas.",
         "isCorrect": true,
-        "legalReference": "SENPLADES, Ley de Participación Ciudadana, Constitución Art. 280"
+        "legalReference": "Secretaría Nacional de Planificación, Ley de Participación Ciudadana, Constitución Art. 280"
       }
     ]
   },
@@ -2128,7 +2128,7 @@
         "xpReward": 75,
         "educationalFeedback": "✅ Correcto. La modernización seria combina 'quick wins' (mejoras rápidas y visibles que generan apoyo) con reformas estructurales de fondo que trascienden el ciclo político. Los resultados rápidos no deben sacrificar la sostenibilidad de largo plazo.",
         "isCorrect": true,
-        "legalReference": "Plan Nacional de Desarrollo, SENPLADES, Gestión del Cambio"
+        "legalReference": "Plan Nacional de Desarrollo, Secretaría Nacional de Planificación, Gestión del Cambio"
       },
       {
         "id": "NV045-B",
@@ -2137,7 +2137,7 @@
         "xpReward": 5,
         "educationalFeedback": "❌ Priorizar solo lo mediático produce 'elefantes blancos' y reformas superficiales que colapsan después. La modernización del Estado requiere visión de largo plazo, no maquillaje electoral. Los problemas estructurales no se resuelven con anuncios.",
         "isCorrect": false,
-        "legalReference": "SENPLADES Planificación"
+        "legalReference": "Secretaría Nacional de Planificación Planificación"
       },
       {
         "id": "NV045-C",
@@ -2146,7 +2146,7 @@
         "xpReward": 25,
         "educationalFeedback": "⚠️ Las reformas de largo plazo son esenciales, pero ignorar totalmente la necesidad de mostrar avances puede hacer que el plan pierda apoyo político y se cancele antes de madurar. Hay que generar apoyo con logros visibles que sostengan las reformas profundas.",
         "isCorrect": false,
-        "legalReference": "Gestión del Cambio, SENPLADES"
+        "legalReference": "Gestión del Cambio, Secretaría Nacional de Planificación"
       },
       {
         "id": "NV045-D",
@@ -2155,7 +2155,7 @@
         "xpReward": 80,
         "educationalFeedback": "✅ Excelente. La estrategia óptima: una hoja de ruta que entregue victorias tempranas para generar apoyo, avance en reformas estructurales de fondo, mida impacto real (no solo actividad) y se ancle en un marco normativo e institucional que garantice su continuidad más allá de un solo gobierno. Así la modernización se vuelve política de Estado.",
         "isCorrect": true,
-        "legalReference": "Plan Nacional de Desarrollo, SENPLADES, Política de Estado, OCDE"
+        "legalReference": "Plan Nacional de Desarrollo, Secretaría Nacional de Planificación, Política de Estado, OCDE"
       }
     ]
   }

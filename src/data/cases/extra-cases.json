@@ -1,14 +1,14 @@
 [
   {
     "id": "EX001",
-    "title": "[FÁCIL] ¿Qué hace el SNAP?",
-    "description": "Un ciudadano recién graduado que aplicó a un cargo público te pregunta: '¿Para qué sirve el SNAP y qué relación tiene con mi trabajo como servidor público?'",
+    "title": "[FÁCIL] ¿Qué hace la Secretaría General de la Administración Pública?",
+    "description": "Un ciudadano recién graduado que aplicó a un cargo público te pregunta: '¿Para qué sirve la Secretaría General de la Administración Pública y qué relación tiene con mi trabajo como servidor público?'",
     "category": "transparency",
     "npcId": "citizen-001",
     "requiredRank": "auxiliary",
     "difficulty": "easy",
     "tags": [
-      "SNAP",
+      "administración-pública",
       "función-pública",
       "fundamentos",
       "LOSEP"
@@ -16,53 +16,53 @@
     "options": [
       {
         "id": "EX001-A",
-        "text": "El SNAP rectora la gestión del talento humano y la calidad del servicio público en Ecuador",
+        "text": "La Secretaría General de la Administración Pública coordina la gestión y la calidad del servicio público en Ecuador",
         "delta": {
           "citizenSatisfaction": 10,
           "legality": 12,
           "institutionalReputation": 8
         },
         "xpReward": 40,
-        "educationalFeedback": "✅ La Secretaría Nacional de la Administración Pública (SNAP) norma y regula la gestión del servicio público: simplificación de trámites, calidad de atención, tecnología institucional y cultura organizacional. Todo servidor público está sujeto a sus normas técnicas y directrices.",
+        "educationalFeedback": "✅ La Secretaría General de la Administración Pública coordina la administración pública: simplificación de trámites, calidad de atención, gobierno digital y modernización del Estado. Asumió funciones que antes tenía la SNAP (Secretaría Nacional de la Administración Pública, suprimida en 2017). Todo servidor público está sujeto a sus directrices.",
         "isCorrect": true,
-        "legalReference": "Ley del SNAP, LOSEP Art. 51"
+        "legalReference": "LOSEP Art. 51; directrices de la Secretaría General de la Administración Pública"
       },
       {
         "id": "EX001-B",
-        "text": "El SNAP controla los ingresos del Estado como el SRI",
+        "text": "La Secretaría General de la Administración Pública controla los ingresos del Estado como el SRI",
         "delta": {
           "legality": -8,
           "institutionalReputation": -5
         },
         "xpReward": 0,
-        "educationalFeedback": "❌ El SRI recauda impuestos. El SNAP gestiona la calidad y organización del servicio público, no las finanzas del Estado. Son instituciones completamente distintas con mandatos diferentes.",
+        "educationalFeedback": "❌ El SRI recauda impuestos. La Secretaría General de la Administración Pública gestiona la calidad y organización del servicio público, no las finanzas del Estado. Son instituciones completamente distintas con mandatos diferentes.",
         "isCorrect": false,
-        "legalReference": "Ley del SNAP, Ley del SRI"
+        "legalReference": "normativa de la Secretaría General de la Administración Pública, Ley del SRI"
       },
       {
         "id": "EX001-C",
-        "text": "El SNAP sanciona a los funcionarios que cometen delitos",
+        "text": "La Secretaría General de la Administración Pública sanciona a los funcionarios que cometen delitos",
         "delta": {
           "legality": -5,
           "institutionalReputation": -4
         },
         "xpReward": 0,
-        "educationalFeedback": "❌ Las sanciones penales las aplica la Fiscalía. La Contraloría aplica responsabilidad administrativa-civil. El SNAP emite normas de calidad y gestión, pero no es un organismo sancionador.",
+        "educationalFeedback": "❌ Las sanciones penales las aplica la Fiscalía. La Contraloría aplica responsabilidad administrativa-civil. La Secretaría General de la Administración Pública emite normas de calidad y gestión, pero no es un organismo sancionador.",
         "isCorrect": false,
-        "legalReference": "COIP, Ley de la Contraloría, Ley del SNAP"
+        "legalReference": "COIP, Ley de la Contraloría, normativa de la Secretaría General de la Administración Pública"
       },
       {
         "id": "EX001-D",
-        "text": "El SNAP establece normas de calidad del servicio que como funcionario debo conocer y cumplir",
+        "text": "La Secretaría General de la Administración Pública establece normas de calidad del servicio que como funcionario debo conocer y cumplir",
         "delta": {
           "citizenSatisfaction": 12,
           "legality": 10,
           "institutionalReputation": 10
         },
         "xpReward": 45,
-        "educationalFeedback": "✅ Todo servidor público debe conocer las normas del SNAP: simplificación de trámites, gestión por procesos, calidad de atención y gobierno digital. Son de cumplimiento obligatorio para todas las instituciones de la función ejecutiva.",
+        "educationalFeedback": "✅ Todo servidor público debe conocer las normas de simplificación de trámites, gestión por procesos y calidad de atención que coordina la Secretaría General de la Administración Pública (antes la SNAP). Son de cumplimiento obligatorio en la función ejecutiva.",
         "isCorrect": true,
-        "legalReference": "Ley del SNAP Art. 51, LOSEP Art. 22"
+        "legalReference": "LOSEP Art. 22; directrices de la Secretaría General de la Administración Pública"
       }
     ]
   },
@@ -335,7 +335,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ Atender la necesidad inmediata Y resolver la causa raíz (la dificultad para sacar citas) es la práctica más completa. Enseñarle a usar el sistema o registrar su información para ayuda futura es servicio público de calidad.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 35, SNAP Norma de Calidad del Servicio"
+        "legalReference": "Constitución Art. 35, Secretaría General de la Administración Pública Norma de Calidad del Servicio"
       }
     ]
   },
@@ -405,7 +405,7 @@
         "xpReward": 60,
         "educationalFeedback": "✅ Comenzar por los pilares más débiles es estratégicamente correcto: mejora el puntaje global más eficientemente y corrige brechas reales. Un plan con metas específicas para cada pilar, con responsables y cronograma, es la mejor práctica de gestión institucional.",
         "isCorrect": true,
-        "legalReference": "OGP Plan de Acción, CPCCS Metodología, SENPLADES Planificación"
+        "legalReference": "OGP Plan de Acción, CPCCS Metodología, Secretaría Nacional de Planificación Planificación"
       }
     ]
   },
@@ -518,7 +518,7 @@
           "citizenSatisfaction": 10
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ El principio de finalidad de la LOPDP establece que los datos personales solo pueden tratarse para el fin específico por el que fueron recopilados. Compartir datos de trámites con empresas de marketing viola este principio fundamentalmente. El Ministerio de Telecomunicaciones es el ente rector de protección de datos en Ecuador.",
+        "educationalFeedback": "✅ El principio de finalidad de la LOPDP establece que los datos personales solo pueden tratarse para el fin específico por el que fueron recopilados. Compartir datos de trámites con empresas de marketing viola este principio fundamentalmente. El Ministerio de Infraestructura y Tecnología es el ente rector de protección de datos en Ecuador.",
         "isCorrect": true,
         "legalReference": "LOPDP Art. 11, 22; Constitución Art. 66 numeral 19"
       },
@@ -537,16 +537,16 @@
       },
       {
         "id": "EX008-D",
-        "text": "Reportar la situación a la unidad jurídica y al Ministerio de Telecomunicaciones",
+        "text": "Reportar la situación a la unidad jurídica y al Ministerio de Infraestructura y Tecnología",
         "delta": {
           "legality": 18,
           "institutionalReputation": 14,
           "citizenSatisfaction": 8
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Reportar una instrucción ilegal es la respuesta correcta. El Ministerio de Telecomunicaciones supervisa el cumplimiento de la LOPDP. El funcionario que reporta está protegido por la LOSEP Art. 90 de represalias. Esta acción también protege a la institución de sanciones.",
+        "educationalFeedback": "✅ Reportar una instrucción ilegal es la respuesta correcta. El Ministerio de Infraestructura y Tecnología supervisa el cumplimiento de la LOPDP. El funcionario que reporta está protegido por la LOSEP Art. 90 de represalias. Esta acción también protege a la institución de sanciones.",
         "isCorrect": true,
-        "legalReference": "LOPDP Art. 22, LOSEP Art. 90, MINTEL Supervisión LOPDP"
+        "legalReference": "LOPDP Art. 22, LOSEP Art. 90, Ministerio de Infraestructura y Tecnología Supervisión LOPDP"
       }
     ]
   },
@@ -586,9 +586,9 @@
           "institutionalReputation": 16
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ El modelo uruguayo se basa en tres pilares: 1) AGESIC con mandato y presupuesto propios, 2) Plataforma de interoperabilidad que conecta todas las instituciones, 3) Portal único (uruguay.gob.uy) donde el ciudadano accede a todos los trámites. Ecuador tiene el MINTEL y la PIDE como equivalentes, pero aún en desarrollo.",
+        "educationalFeedback": "✅ El modelo uruguayo se basa en tres pilares: 1) AGESIC con mandato y presupuesto propios, 2) Plataforma de interoperabilidad que conecta todas las instituciones, 3) Portal único (uruguay.gob.uy) donde el ciudadano accede a todos los trámites. Ecuador tiene el Ministerio de Infraestructura y Tecnología y la PIDE como equivalentes, pero aún en desarrollo.",
         "isCorrect": true,
-        "legalReference": "AGESIC Uruguay, MINTEL Ecuador - PIDE, CEPAL 2023"
+        "legalReference": "AGESIC Uruguay, Ministerio de Infraestructura y Tecnología Ecuador - PIDE, CEPAL 2023"
       },
       {
         "id": "EX009-C",
@@ -605,7 +605,7 @@
       },
       {
         "id": "EX009-D",
-        "text": "Aplicar el modelo uruguayo adaptado: fortalecer el MINTEL, completar la PIDE y crear un portal único",
+        "text": "Aplicar el modelo uruguayo adaptado: fortalecer el Ministerio de Infraestructura y Tecnología, completar la PIDE y crear un portal único",
         "delta": {
           "citizenSatisfaction": 16,
           "legality": 12,
@@ -613,9 +613,9 @@
           "budget": -4
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ Aprender del modelo uruguayo y adaptarlo al contexto ecuatoriano es la estrategia correcta. Ecuador ya tiene los elementos base: MINTEL como coordinador, PIDE como plataforma de interoperabilidad, y el Decreto 1384 como mandato legal. Completar y fortalecer estos elementos puede llevar a Ecuador al nivel de Uruguay en 3-5 años.",
+        "educationalFeedback": "✅ Aprender del modelo uruguayo y adaptarlo al contexto ecuatoriano es la estrategia correcta. Ecuador ya tiene los elementos base: Ministerio de Infraestructura y Tecnología como coordinador, PIDE como plataforma de interoperabilidad, y el Decreto 1384 como mandato legal. Completar y fortalecer estos elementos puede llevar a Ecuador al nivel de Uruguay en 3-5 años.",
         "isCorrect": true,
-        "legalReference": "Decreto 1384, MINTEL - PIDE, AGESIC Uruguay, CEPAL 2023"
+        "legalReference": "Decreto 1384, Ministerio de Infraestructura y Tecnología - PIDE, AGESIC Uruguay, CEPAL 2023"
       }
     ]
   },
@@ -955,9 +955,9 @@
           "budget": -4
         },
         "xpReward": 65,
-        "educationalFeedback": "✅ El sandbox regulatorio permite probar innovaciones en entornos controlados. Datos anonimizados protegen la privacidad (LOPDP), la supervisión humana evita errores sistémicos y la evaluación de impacto permite identificar sesgos. España, Colombia y Chile usan este modelo para IA en sector público. El SNAP podría regular el piloto.",
+        "educationalFeedback": "✅ El sandbox regulatorio permite probar innovaciones en entornos controlados. Datos anonimizados protegen la privacidad (LOPDP), la supervisión humana evita errores sistémicos y la evaluación de impacto permite identificar sesgos. España, Colombia y Chile usan este modelo para IA en sector público. La Secretaría General de la Administración Pública podría regular el piloto.",
         "isCorrect": true,
-        "legalReference": "LOPDP Art. 11, SNAP Laboratorio de Gobierno, Carta Iberoamericana de IA Pública 2023"
+        "legalReference": "LOPDP Art. 11, Secretaría General de la Administración Pública Laboratorio de Gobierno, Carta Iberoamericana de IA Pública 2023"
       },
       {
         "id": "EX014-D",

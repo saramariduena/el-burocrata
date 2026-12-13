@@ -38,9 +38,9 @@
           "budget": 2
         },
         "xpReward": 15,
-        "educationalFeedback": "Conservador pero que pierde una oportunidad. La Agenda Digital Ecuador del MINTEL promueve el uso de IA para eficiencia estatal. Un 85% de precisión puede ser valioso como herramienta de apoyo con supervisión humana. La LOPDP permite decisiones algorítmicas asistidas si hay garantías adecuadas (Art. 23).",
+        "educationalFeedback": "Conservador pero que pierde una oportunidad. La Agenda Digital Ecuador del Ministerio de Infraestructura y Tecnología promueve el uso de IA para eficiencia estatal. Un 85% de precisión puede ser valioso como herramienta de apoyo con supervisión humana. La LOPDP permite decisiones algorítmicas asistidas si hay garantías adecuadas (Art. 23).",
         "isCorrect": false,
-        "legalReference": "LOPDP Art. 23, MINTEL Agenda Digital Ecuador"
+        "legalReference": "LOPDP Art. 23, Ministerio de Infraestructura y Tecnología Agenda Digital Ecuador"
       },
       {
         "id": "AI001-C",
@@ -68,7 +68,7 @@
         "xpReward": 80,
         "educationalFeedback": "✅ Excelente. Este es el modelo de gobernanza IA responsable según la normativa ecuatoriana. La LOPDP Art. 26 exige Evaluación de Impacto de Protección de Datos (EIPD) para tratamiento de alto riesgo. El mecanismo de apelación cumple la Constitución Art. 76. Auditar sesgos protege a grupos vulnerables (Constitución Art. 66 num. 4: igualdad).",
         "isCorrect": true,
-        "legalReference": "LOPDP Art. 23, 26, Constitución Art. 34, 66 num. 4, 76, MINTEL Agenda Digital"
+        "legalReference": "LOPDP Art. 23, 26, Constitución Art. 34, 66 num. 4, 76, Ministerio de Infraestructura y Tecnología Agenda Digital"
       }
     ]
   },
@@ -84,7 +84,7 @@
       "chatbot",
       "LOSEP",
       "Agenda-Digital",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "atención-ciudadana",
       "automatización"
     ],
@@ -97,9 +97,9 @@
           "institutionalReputation": -5
         },
         "xpReward": 5,
-        "educationalFeedback": "❌ Incorrecto desde el marco del servicio público ecuatoriano. La COA Art. 31 garantiza el derecho a servicios eficientes. La Agenda Digital Ecuador del MINTEL promueve la automatización para mejorar la calidad del servicio. La LOSEP no contempla la resistencia a la modernización como causa justificada. La automatización debe ir acompañada de reconversión laboral.",
+        "educationalFeedback": "❌ Incorrecto desde el marco del servicio público ecuatoriano. La COA Art. 31 garantiza el derecho a servicios eficientes. La Agenda Digital Ecuador del Ministerio de Infraestructura y Tecnología promueve la automatización para mejorar la calidad del servicio. La LOSEP no contempla la resistencia a la modernización como causa justificada. La automatización debe ir acompañada de reconversión laboral.",
         "isCorrect": false,
-        "legalReference": "COA Art. 31, LOSEP, MINTEL Agenda Digital Ecuador"
+        "legalReference": "COA Art. 31, LOSEP, Ministerio de Infraestructura y Tecnología Agenda Digital Ecuador"
       },
       {
         "id": "AI002-B",
@@ -110,9 +110,9 @@
           "budget": -8
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Correcto. El modelo híbrido humano-IA es el más efectivo. La LOPDP Art. 37 exige que el responsable garantice la seguridad de datos procesados por el chatbot. La Agenda Digital Ecuador (MINTEL) promueve este modelo para servicios ciudadanos 24/7. Los funcionarios se enfocan en casos que requieren criterio y empatía.",
+        "educationalFeedback": "✅ Correcto. El modelo híbrido humano-IA es el más efectivo. La LOPDP Art. 37 exige que el responsable garantice la seguridad de datos procesados por el chatbot. La Agenda Digital Ecuador (Ministerio de Infraestructura y Tecnología) promueve este modelo para servicios ciudadanos 24/7. Los funcionarios se enfocan en casos que requieren criterio y empatía.",
         "isCorrect": true,
-        "legalReference": "LOPDP Art. 37, COA Art. 31, MINTEL Agenda Digital Ecuador"
+        "legalReference": "LOPDP Art. 37, COA Art. 31, Ministerio de Infraestructura y Tecnología Agenda Digital Ecuador"
       },
       {
         "id": "AI002-C",
@@ -125,7 +125,7 @@
         "xpReward": 20,
         "educationalFeedback": "Estándar contraproducente. Buscar 90% de autonomía puede llevar a respuestas erróneas sin supervisión. La LOPDP Art. 23 limita las decisiones completamente automatizadas. El modelo ecuatoriano de gobierno digital no contempla la eliminación total del factor humano en atención ciudadana.",
         "isCorrect": false,
-        "legalReference": "LOPDP Art. 23, MINTEL Agenda Digital"
+        "legalReference": "LOPDP Art. 23, Ministerio de Infraestructura y Tecnología Agenda Digital"
       },
       {
         "id": "AI002-D",
@@ -138,7 +138,7 @@
         "xpReward": 65,
         "educationalFeedback": "✅ Excelente. La transformación digital requiere desarrollo del capital humano. El IAEN (Instituto de Altos Estudios Nacionales) ofrece programas de formación en gobierno digital para servidores públicos. La LOSEP Art. 69 establece el derecho a la capacitación. Capacitar al equipo convierte la automatización en oportunidad de desarrollo profesional.",
         "isCorrect": true,
-        "legalReference": "LOSEP Art. 69, IAEN, MINTEL Agenda Digital, COA Art. 31"
+        "legalReference": "LOSEP Art. 69, IAEN, Ministerio de Infraestructura y Tecnología Agenda Digital, COA Art. 31"
       }
     ]
   },
@@ -207,9 +207,9 @@
           "citizenSatisfaction": -5
         },
         "xpReward": 5,
-        "educationalFeedback": "❌ Evasión del problema que viola el principio de igualdad. La Constitución Art. 66 num. 4 prohíbe la discriminación. Usar tecnología de dos velocidades (urbana vs. rural) profundiza la brecha digital. El Plan Nacional de Gobierno Digital del MINTEL tiene como objetivo explícito reducir la brecha digital territorial en Ecuador.",
+        "educationalFeedback": "❌ Evasión del problema que viola el principio de igualdad. La Constitución Art. 66 num. 4 prohíbe la discriminación. Usar tecnología de dos velocidades (urbana vs. rural) profundiza la brecha digital. El Plan Nacional de Gobierno Digital del Ministerio de Infraestructura y Tecnología tiene como objetivo explícito reducir la brecha digital territorial en Ecuador.",
         "isCorrect": false,
-        "legalReference": "Constitución Art. 66 num. 4, MINTEL Plan Gobierno Digital, LOPDP Art. 26"
+        "legalReference": "Constitución Art. 66 num. 4, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital, LOPDP Art. 26"
       }
     ]
   },
@@ -323,9 +323,9 @@
           "budget": 2
         },
         "xpReward": 15,
-        "educationalFeedback": "❌ Demasiado restrictivo y contrario a la Agenda Digital Ecuador del MINTEL. La IA generativa tiene usos legítimos en documentación y análisis. La solución correcta es regular su uso con protocolos de verificación obligatoria, no prohibirla. La LOSEP Art. 69 impulsa la actualización tecnológica de los servidores públicos.",
+        "educationalFeedback": "❌ Demasiado restrictivo y contrario a la Agenda Digital Ecuador del Ministerio de Infraestructura y Tecnología. La IA generativa tiene usos legítimos en documentación y análisis. La solución correcta es regular su uso con protocolos de verificación obligatoria, no prohibirla. La LOSEP Art. 69 impulsa la actualización tecnológica de los servidores públicos.",
         "isCorrect": false,
-        "legalReference": "MINTEL Agenda Digital Ecuador, LOSEP Art. 69"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Agenda Digital Ecuador, LOSEP Art. 69"
       },
       {
         "id": "AI005-C",
@@ -336,9 +336,9 @@
           "citizenSatisfaction": 5
         },
         "xpReward": 40,
-        "educationalFeedback": "✅ Correcto. Las guías de uso responsable de IA son necesarias. Deben incluir: obligación de verificar datos generados, el responsable final es el firmante (COA Art. 18), casos de uso permitidos y prohibidos, y referencias a la LOPDP cuando se procesen datos de ciudadanos. El MINTEL puede emitir normativa técnica de referencia.",
+        "educationalFeedback": "✅ Correcto. Las guías de uso responsable de IA son necesarias. Deben incluir: obligación de verificar datos generados, el responsable final es el firmante (COA Art. 18), casos de uso permitidos y prohibidos, y referencias a la LOPDP cuando se procesen datos de ciudadanos. El Ministerio de Infraestructura y Tecnología puede emitir normativa técnica de referencia.",
         "isCorrect": true,
-        "legalReference": "COA Art. 18, LOSEP Art. 22, LOPDP Art. 37, MINTEL"
+        "legalReference": "COA Art. 18, LOSEP Art. 22, LOPDP Art. 37, Ministerio de Infraestructura y Tecnología"
       },
       {
         "id": "AI005-D",

@@ -91,9 +91,9 @@
           "institutionalReputation": 6
         },
         "xpReward": 40,
-        "educationalFeedback": "✅ Correcto. Max Weber describió la burocracia como organización basada en reglas, jerarquía y procedimientos formales. En su forma extrema genera lo que se llama 'disfunción burocrática': el procedimiento se vuelve el fin en sí mismo, en lugar de servir al ciudadano. El SNAP tiene la misión de simplificar estos procesos.",
+        "educationalFeedback": "✅ Correcto. Max Weber describió la burocracia como organización basada en reglas, jerarquía y procedimientos formales. En su forma extrema genera lo que se llama 'disfunción burocrática': el procedimiento se vuelve el fin en sí mismo, en lugar de servir al ciudadano. La Secretaría General de la Administración Pública tiene la misión de simplificar estos procesos.",
         "isCorrect": true,
-        "legalReference": "SNAP Norma Técnica de Simplificación de Trámites, COA Art. 42"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica de Simplificación de Trámites, COA Art. 42"
       },
       {
         "id": "SC002-B",
@@ -129,9 +129,9 @@
           "budget": 3
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Excelente propuesta. El SNAP exige que todo trámite público sea revisado para eliminar pasos innecesarios. La Norma Técnica de Simplificación de Trámites establece que cada requisito debe tener justificación legal expresa. Digitalizar firmas con el sistema del BCE reduce tiempo sin eliminar el control.",
+        "educationalFeedback": "✅ Excelente propuesta. La Secretaría General de la Administración Pública exige que todo trámite público sea revisado para eliminar pasos innecesarios. La Norma Técnica de Simplificación de Trámites establece que cada requisito debe tener justificación legal expresa. Digitalizar firmas con el sistema del BCE reduce tiempo sin eliminar el control.",
         "isCorrect": true,
-        "legalReference": "SNAP Norma Técnica de Simplificación, Decreto 1384, COA Art. 42"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica de Simplificación, Decreto 1384, COA Art. 42"
       }
     ]
   },
@@ -160,9 +160,9 @@
           "institutionalReputation": 12
         },
         "xpReward": 50,
-        "educationalFeedback": "✅ El principio de eficiencia (Constitución Art. 227) y simplicidad (COA Art. 31) obligan a eliminar pasos sin base legal. Reportar la ineficiencia es parte de la mejora continua del servicio público. El SNAP puede auditar y eliminar estos pasos mediante su norma de simplificación.",
+        "educationalFeedback": "✅ El principio de eficiencia (Constitución Art. 227) y simplicidad (COA Art. 31) obligan a eliminar pasos sin base legal. Reportar la ineficiencia es parte de la mejora continua del servicio público. La Secretaría General de la Administración Pública puede auditar y eliminar estos pasos mediante su norma de simplificación.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 227, COA Art. 31, SNAP Norma Técnica"
+        "legalReference": "Constitución Art. 227, COA Art. 31, Secretaría General de la Administración Pública Norma Técnica"
       },
       {
         "id": "SC003-B",
@@ -192,7 +192,7 @@
       },
       {
         "id": "SC003-D",
-        "text": "Atenderle inmediatamente y proponer un proceso de mejora formal ante el SNAP",
+        "text": "Atenderle inmediatamente y proponer un proceso de mejora formal ante la Secretaría General de la Administración Pública",
         "delta": {
           "citizenSatisfaction": 18,
           "legality": 12,
@@ -200,9 +200,9 @@
           "budget": 2
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ La mejora de procesos es una función institucional. El SNAP tiene instrumentos para revisar y simplificar trámites. Proponer mejoras formales protege al funcionario y genera un cambio sistémico que beneficia a todos los ciudadanos futuros.",
+        "educationalFeedback": "✅ La mejora de procesos es una función institucional. La Secretaría General de la Administración Pública tiene instrumentos para revisar y simplificar trámites. Proponer mejoras formales protege al funcionario y genera un cambio sistémico que beneficia a todos los ciudadanos futuros.",
         "isCorrect": true,
-        "legalReference": "SNAP Norma Técnica de Simplificación, COA Art. 31"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica de Simplificación, COA Art. 31"
       }
     ]
   },
@@ -257,7 +257,7 @@
         "xpReward": 0,
         "educationalFeedback": "❌ La Integración es la fase más avanzada: los sistemas del Estado comparten datos automáticamente (como el modelo X-Road de Estonia). Tener un sitio web con formularios descargables es el nivel más básico, muy lejos de la integración.",
         "isCorrect": false,
-        "legalReference": "OEA Carta Iberoamericana de Gobierno Electrónico, MINTEL"
+        "legalReference": "OEA Carta Iberoamericana de Gobierno Electrónico, Ministerio de Infraestructura y Tecnología"
       },
       {
         "id": "SC004-D",
@@ -271,7 +271,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ Identificar la fase actual Y proponer un plan de mejora es la actitud correcta. El Decreto 1384 obliga a las instituciones a avanzar hacia la transacción completa en línea. Uruguay y Chile lograron pasar de presencia a transacción en 3 años con inversión focalizada.",
         "isCorrect": true,
-        "legalReference": "Decreto 1384, Plan Nacional de Gobierno Digital, MINTEL"
+        "legalReference": "Decreto 1384, Plan Nacional de Gobierno Digital, Ministerio de Infraestructura y Tecnología"
       }
     ]
   },
@@ -571,7 +571,7 @@
         "xpReward": 50,
         "educationalFeedback": "✅ La Nueva Gestión Pública (NGP) de Hood (1991) critica que la burocracia mide procesos, no impactos. Reportar '45 reuniones' no dice si mejoró la vida de los ciudadanos. El modelo gerencial exige indicadores de resultado: '¿cuántos ciudadanos accedieron a agua potable?', '¿en cuánto bajó el tiempo de trámites?'.",
         "isCorrect": true,
-        "legalReference": "SENPLADES Plan Nacional de Desarrollo, SNAP Norma de Planificación"
+        "legalReference": "Secretaría Nacional de Planificación Plan Nacional de Desarrollo, Secretaría General de la Administración Pública Norma de Planificación"
       },
       {
         "id": "SC009-B",
@@ -581,9 +581,9 @@
           "legality": -5
         },
         "xpReward": 5,
-        "educationalFeedback": "❌ Es una diferencia conceptual profunda. Medir actividades (enfoque de proceso) puede mostrar mucha actividad sin ningún impacto real. Medir resultados (enfoque de impacto) obliga a demostrar que la gestión mejoró algo concreto. La SENPLADES y el Plan Nacional exigen indicadores de resultado.",
+        "educationalFeedback": "❌ Es una diferencia conceptual profunda. Medir actividades (enfoque de proceso) puede mostrar mucha actividad sin ningún impacto real. Medir resultados (enfoque de impacto) obliga a demostrar que la gestión mejoró algo concreto. La Secretaría Nacional de Planificación y el Plan Nacional exigen indicadores de resultado.",
         "isCorrect": false,
-        "legalReference": "SENPLADES Marco Lógico, NGP - Hood 1991"
+        "legalReference": "Secretaría Nacional de Planificación Marco Lógico, NGP - Hood 1991"
       },
       {
         "id": "SC009-C",
@@ -609,7 +609,7 @@
         "xpReward": 55,
         "educationalFeedback": "✅ El enfoque balanceado (Balanced Scorecard en el sector público) combina indicadores de proceso y de resultado. El Plan Nacional de Desarrollo de Ecuador usa matrices que vinculan actividades con metas e indicadores de resultado. Esto permite monitorear el avance y demostrar impacto.",
         "isCorrect": true,
-        "legalReference": "SENPLADES Plan Nacional, Marco Lógico de Planificación"
+        "legalReference": "Secretaría Nacional de Planificación Plan Nacional, Marco Lógico de Planificación"
       }
     ]
   },
@@ -777,9 +777,9 @@
           "institutionalReputation": 12
         },
         "xpReward": 50,
-        "educationalFeedback": "✅ El COA Art. 42 establece que la administración no puede exigir documentos que ya obran en su poder o en poder de otras entidades del Estado. La Plataforma de Interoperabilidad del Estado (PIDE) del MINTEL conecta los sistemas de SRI, DIGERCIC, IESS y otras entidades para que compartan datos automáticamente.",
+        "educationalFeedback": "✅ El COA Art. 42 establece que la administración no puede exigir documentos que ya obran en su poder o en poder de otras entidades del Estado. La Plataforma de Interoperabilidad del Estado (PIDE) del Ministerio de Infraestructura y Tecnología conecta los sistemas de SRI, DIGERCIC, IESS y otras entidades para que compartan datos automáticamente.",
         "isCorrect": true,
-        "legalReference": "COA Art. 42, MINTEL - PIDE Ecuador, Decreto 1384"
+        "legalReference": "COA Art. 42, Ministerio de Infraestructura y Tecnología - PIDE Ecuador, Decreto 1384"
       },
       {
         "id": "SC012-B",
@@ -790,9 +790,9 @@
           "institutionalReputation": -12
         },
         "xpReward": 0,
-        "educationalFeedback": "❌ El COA explícitamente prohíbe esta práctica. Decir que 'no hay nada que hacer' es incorrecto y genera frustración ciudadana. El servidor debe informar sobre sus derechos e iniciar el proceso de simplificación. El SNAP tiene mecanismos para reportar esta duplicación.",
+        "educationalFeedback": "❌ El COA explícitamente prohíbe esta práctica. Decir que 'no hay nada que hacer' es incorrecto y genera frustración ciudadana. El servidor debe informar sobre sus derechos e iniciar el proceso de simplificación. La Secretaría General de la Administración Pública tiene mecanismos para reportar esta duplicación.",
         "isCorrect": false,
-        "legalReference": "COA Art. 42, SNAP Simplificación de Trámites"
+        "legalReference": "COA Art. 42, Secretaría General de la Administración Pública Simplificación de Trámites"
       },
       {
         "id": "SC012-C",
@@ -809,7 +809,7 @@
       },
       {
         "id": "SC012-D",
-        "text": "Aceptar los documentos que ya tiene la institución, gestionar el resto vía PIDE y reportar la duplicación al SNAP",
+        "text": "Aceptar los documentos que ya tiene la institución, gestionar el resto vía PIDE y reportar la duplicación a la Secretaría General de la Administración Pública",
         "delta": {
           "legality": 16,
           "institutionalReputation": 14,
@@ -817,9 +817,9 @@
           "citizenSatisfaction": 18
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ Esta es la respuesta que combina solución inmediata (aceptar lo que ya está disponible) con mejora sistémica (reportar al SNAP). La PIDE permite que las instituciones consulten en tiempo real si un ciudadano debe al SRI, tiene RUC activo o tiene antecedentes. Estonia ha eliminado casi completamente la presentación de documentos físicos con este modelo.",
+        "educationalFeedback": "✅ Esta es la respuesta que combina solución inmediata (aceptar lo que ya está disponible) con mejora sistémica (reportar a la Secretaría General de la Administración Pública). La PIDE permite que las instituciones consulten en tiempo real si un ciudadano debe al SRI, tiene RUC activo o tiene antecedentes. Estonia ha eliminado casi completamente la presentación de documentos físicos con este modelo.",
         "isCorrect": true,
-        "legalReference": "COA Art. 42, MINTEL - PIDE, SNAP Simplificación, Estonia X-Road"
+        "legalReference": "COA Art. 42, Ministerio de Infraestructura y Tecnología - PIDE, Secretaría General de la Administración Pública Simplificación, Estonia X-Road"
       }
     ]
   },
@@ -1019,13 +1019,13 @@
           "budget": -4
         },
         "xpReward": 65,
-        "educationalFeedback": "✅ El diseño inclusivo de mecanismos de participación requiere múltiples canales adaptados al contexto. Porto Alegre (Brasil) combinó asambleas presenciales con plataformas digitales en su modelo pionero de presupuesto participativo. El GAD puede usar infocentros del MINTEL como puntos de acceso digital asistido.",
+        "educationalFeedback": "✅ El diseño inclusivo de mecanismos de participación requiere múltiples canales adaptados al contexto. Porto Alegre (Brasil) combinó asambleas presenciales con plataformas digitales en su modelo pionero de presupuesto participativo. El GAD puede usar infocentros del Ministerio de Infraestructura y Tecnología como puntos de acceso digital asistido.",
         "isCorrect": true,
-        "legalReference": "COOTAD Art. 304, MINTEL Infocentros, Ley Orgánica de Participación Ciudadana Art. 72"
+        "legalReference": "COOTAD Art. 304, Ministerio de Infraestructura y Tecnología Infocentros, Ley Orgánica de Participación Ciudadana Art. 72"
       },
       {
         "id": "SC015-D",
-        "text": "Solicitar al MINTEL instalar internet en el cantón antes de implementar el presupuesto participativo",
+        "text": "Solicitar al Ministerio de Infraestructura y Tecnología instalar internet en el cantón antes de implementar el presupuesto participativo",
         "delta": {
           "citizenSatisfaction": 5,
           "legality": -5,
@@ -1035,7 +1035,7 @@
         "xpReward": 15,
         "educationalFeedback": "⚠️ La conectividad es importante pero no puede ser condición previa que paralice la participación. El COOTAD no condiciona el presupuesto participativo a la conectividad. Esperar la infraestructura puede tomar años. La solución correcta es implementar con los medios disponibles ahora, incluyendo tecnología donde sea posible.",
         "isCorrect": false,
-        "legalReference": "COOTAD Art. 304, Plan Nacional de Conectividad MINTEL"
+        "legalReference": "COOTAD Art. 304, Plan Nacional de Conectividad Ministerio de Infraestructura y Tecnología"
       }
     ]
   }

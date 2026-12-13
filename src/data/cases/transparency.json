@@ -32,16 +32,16 @@
         "text": "Pedir nuevos documentos que ya constan en el expediente para dilatar el trámite",
         "delta": { "citizenSatisfaction": -10, "legality": -15, "institutionalReputation": -8 },
         "xpReward": 5,
-        "educationalFeedback": "❌ El Código Orgánico Administrativo (COA, 2017) prohíbe en su Art. 42 exigir documentos que ya obran en poder de la administración. Esta práctica, conocida como 'burocracia obstruccionista', viola también el principio de simplicidad y puede dar lugar a queja ante el SNAP.",
+        "educationalFeedback": "❌ El Código Orgánico Administrativo (COA, 2017) prohíbe en su Art. 42 exigir documentos que ya obran en poder de la administración. Esta práctica, conocida como 'burocracia obstruccionista', viola también el principio de simplicidad y puede dar lugar a queja ante la Secretaría General de la Administración Pública.",
         "isCorrect": false,
-        "legalReference": "COA Art. 42, SNAP Norma Técnica de Trámites"
+        "legalReference": "COA Art. 42, Secretaría General de la Administración Pública Norma Técnica de Trámites"
       },
       {
         "id": "T001-D",
         "text": "Publicar proactivamente el expediente en el portal de transparencia de la institución",
         "delta": { "citizenSatisfaction": 18, "legality": 12, "institutionalReputation": 10 },
         "xpReward": 50,
-        "educationalFeedback": "✅ Excelente. La transparencia activa (Art. 7 LOTAIP) obliga a publicar información sin que medie solicitud. Subir el expediente al portal cumple la ley y evita futuras solicitudes similares. El SNAP promueve portales de trámites en línea como parte del Plan Nacional de Gobierno Digital.",
+        "educationalFeedback": "✅ Excelente. La transparencia activa (Art. 7 LOTAIP) obliga a publicar información sin que medie solicitud. Subir el expediente al portal cumple la ley y evita futuras solicitudes similares. La Secretaría General de la Administración Pública promueve portales de trámites en línea como parte del Plan Nacional de Gobierno Digital.",
         "isCorrect": true,
         "legalReference": "LOTAIP Art. 7, Plan Nacional de Gobierno Digital"
       }
@@ -89,9 +89,9 @@
         "text": "Publicar en formato de datos abiertos (CSV, JSON) en el portal de datos abiertos del Estado ecuatoriano",
         "delta": { "citizenSatisfaction": 20, "legality": 14, "institutionalReputation": 16, "budget": -3 },
         "xpReward": 55,
-        "educationalFeedback": "✅ Excelente. Ecuador tiene un portal nacional de datos abiertos (datos.gob.ec). Publicar en formatos reutilizables cumple el Art. 7 de la LOTAIP y los lineamientos del MINTEL. Permite que periodistas, académicos y ciudadanos fiscalicen el gasto público con herramientas de análisis.",
+        "educationalFeedback": "✅ Excelente. Ecuador tiene un portal nacional de datos abiertos (datos.gob.ec). Publicar en formatos reutilizables cumple el Art. 7 de la LOTAIP y los lineamientos del Ministerio de Infraestructura y Tecnología. Permite que periodistas, académicos y ciudadanos fiscalicen el gasto público con herramientas de análisis.",
         "isCorrect": true,
-        "legalReference": "LOTAIP Art. 7, Acuerdo MINTEL sobre datos abiertos"
+        "legalReference": "LOTAIP Art. 7, Acuerdo Ministerio de Infraestructura y Tecnología sobre datos abiertos"
       }
     ]
   },
@@ -119,7 +119,7 @@
         "text": "Negar indicando que los contratos son 'reservados por seguridad nacional'",
         "delta": { "citizenSatisfaction": -10, "legality": -25, "institutionalReputation": -15 },
         "xpReward": 5,
-        "educationalFeedback": "❌ Grave error. Los contratos TI no son información reservada por seguridad nacional. La clasificación de información reservada está taxativamente limitada por el Art. 17 de la LOTAIP. Usar esta causal indebidamente puede derivar en proceso disciplinario ante el SNAP y denuncia penal por abuso de autoridad (COIP Art. 278).",
+        "educationalFeedback": "❌ Grave error. Los contratos TI no son información reservada por seguridad nacional. La clasificación de información reservada está taxativamente limitada por el Art. 17 de la LOTAIP. Usar esta causal indebidamente puede derivar en proceso disciplinario ante la Secretaría General de la Administración Pública y denuncia penal por abuso de autoridad (COIP Art. 278).",
         "isCorrect": false,
         "legalReference": "LOTAIP Art. 17, COIP Art. 278"
       },
@@ -182,12 +182,12 @@
       },
       {
         "id": "T004-D",
-        "text": "Notificar al SNAP y publicar el informe con el plan de mejora institucional",
+        "text": "Notificar a la Secretaría General de la Administración Pública y publicar el informe con el plan de mejora institucional",
         "delta": { "citizenSatisfaction": 12, "legality": 18, "institutionalReputation": 10 },
         "xpReward": 45,
-        "educationalFeedback": "✅ Correcto. El SNAP (Secretaría Nacional de Administración Pública) supervisa la gestión institucional. Notificarle y publicar el informe con plan de mejora muestra proactividad. La Contraloría valora positivamente las instituciones que responden oportunamente a sus observaciones.",
+        "educationalFeedback": "✅ Correcto. La Secretaría General de la Administración Pública (Secretaría Nacional de Administración Pública) supervisa la gestión institucional. Notificarle y publicar el informe con plan de mejora muestra proactividad. La Contraloría valora positivamente las instituciones que responden oportunamente a sus observaciones.",
         "isCorrect": true,
-        "legalReference": "LOTAIP Art. 7, Decreto Ejecutivo SNAP"
+        "legalReference": "LOTAIP Art. 7, Decreto Ejecutivo Secretaría General de la Administración Pública"
       }
     ]
   },

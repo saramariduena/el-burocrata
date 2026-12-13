@@ -23,7 +23,7 @@
         "text": "Aceptar el documento: la firma electrónica es válida por ley y equivale a la manuscrita",
         "delta": { "legality": 22, "citizenSatisfaction": 18, "institutionalReputation": 14 },
         "xpReward": 55,
-        "educationalFeedback": "✅ Correcto. La LOTDA impulsa que el Estado acepte la firma electrónica en sus trámites, y la Ley de Comercio Electrónico Art. 14 le da igual validez que a la firma manuscrita. Negar un trámite por estar firmado electrónicamente contradice la política de gobierno electrónico que rectorea el MINTEL.",
+        "educationalFeedback": "✅ Correcto. La LOTDA impulsa que el Estado acepte la firma electrónica en sus trámites, y la Ley de Comercio Electrónico Art. 14 le da igual validez que a la firma manuscrita. Negar un trámite por estar firmado electrónicamente contradice la política de gobierno electrónico que rectorea el Ministerio de Infraestructura y Tecnología.",
         "isCorrect": true,
         "legalReference": "LOTDA; Ley de Comercio Electrónico Art. 14"
       },
@@ -676,34 +676,34 @@
     "npcId": "assembly-001",
     "requiredRank": "director",
     "difficulty": "normal",
-    "tags": ["LOTDA", "MINTEL", "rectoria", "gobierno-electronico"],
+    "tags": ["LOTDA", "Ministerio de Infraestructura y Tecnología", "rectoria", "gobierno-electronico"],
     "options": [
       {
         "id": "LOTDA020-A",
-        "text": "Reconocer al MINTEL como rector que transversaliza la adopción de tecnologías digitales en el Estado",
+        "text": "Reconocer al Ministerio de Infraestructura y Tecnología como rector que transversaliza la adopción de tecnologías digitales en el Estado",
         "delta": { "legality": 22, "institutionalReputation": 18, "citizenSatisfaction": 10, "budget": 6 },
         "xpReward": 65,
-        "educationalFeedback": "✅ Correcto. La LOTDA encarga al Ministerio de Telecomunicaciones y de la Sociedad de la Información (MINTEL) transversalizar la adopción de tecnologías digitales en la administración y los servicios públicos. Una rectoría clara evita compras aisladas e incompatibles.",
+        "educationalFeedback": "✅ Correcto. La LOTDA encarga al Ministerio de Infraestructura y Tecnología (Ministerio de Infraestructura y Tecnología) transversalizar la adopción de tecnologías digitales en la administración y los servicios públicos. Una rectoría clara evita compras aisladas e incompatibles.",
         "isCorrect": true,
-        "legalReference": "LOTDA — rectoría del MINTEL"
+        "legalReference": "LOTDA — rectoría del Ministerio de Infraestructura y Tecnología"
       },
       {
         "id": "LOTDA020-B",
         "text": "Dejar que cada institución compre y decida su tecnología sin coordinación central",
         "delta": { "legality": -18, "institutionalReputation": -14, "budget": -16 },
         "xpReward": 0,
-        "educationalFeedback": "❌ Incorrecto. La descoordinación produce islas tecnológicas que no interoperan, duplican gasto y frustran al ciudadano. La LOTDA busca una política digital transversal bajo la rectoría del MINTEL.",
+        "educationalFeedback": "❌ Incorrecto. La descoordinación produce islas tecnológicas que no interoperan, duplican gasto y frustran al ciudadano. La LOTDA busca una política digital transversal bajo la rectoría del Ministerio de Infraestructura y Tecnología.",
         "isCorrect": false,
-        "legalReference": "LOTDA — rectoría del MINTEL; interoperabilidad"
+        "legalReference": "LOTDA — rectoría del Ministerio de Infraestructura y Tecnología; interoperabilidad"
       },
       {
         "id": "LOTDA020-C",
         "text": "Crear una nueva entidad paralela para cada ministerio y así 'especializar' lo digital",
         "delta": { "legality": -8, "institutionalReputation": -8, "budget": -12 },
         "xpReward": 10,
-        "educationalFeedback": "❌ Ineficiente. Multiplicar entidades rectoras fragmenta la política digital y encarece el Estado. La LOTDA ya define una rectoría transversal en el MINTEL; el reto es coordinar bajo ese marco.",
+        "educationalFeedback": "❌ Ineficiente. Multiplicar entidades rectoras fragmenta la política digital y encarece el Estado. La LOTDA ya define una rectoría transversal en el Ministerio de Infraestructura y Tecnología; el reto es coordinar bajo ese marco.",
         "isCorrect": false,
-        "legalReference": "LOTDA — rectoría del MINTEL"
+        "legalReference": "LOTDA — rectoría del Ministerio de Infraestructura y Tecnología"
       }
     ]
   },
@@ -826,22 +826,22 @@
   },
   {
     "id": "LOTDA024",
-    "title": "Presión para saltarse la rectoría del MINTEL",
-    "description": "Un alto funcionario ordena comprar de urgencia una plataforma tecnológica costosa, sin coordinar con el MINTEL ni verificar interoperabilidad, 'porque hay que mostrar resultados ya'.",
+    "title": "Presión para saltarse la rectoría del Ministerio de Infraestructura y Tecnología",
+    "description": "Un alto funcionario ordena comprar de urgencia una plataforma tecnológica costosa, sin coordinar con el Ministerio de Infraestructura y Tecnología ni verificar interoperabilidad, 'porque hay que mostrar resultados ya'.",
     "category": "state-modernization",
     "npcId": "minister-001",
     "requiredRank": "director",
     "difficulty": "hard",
-    "tags": ["LOTDA", "MINTEL", "gobernanza-digital", "gobierno-electronico"],
+    "tags": ["LOTDA", "Ministerio de Infraestructura y Tecnología", "gobernanza-digital", "gobierno-electronico"],
     "options": [
       {
         "id": "LOTDA024-A",
-        "text": "Coordinar con la rectoría del MINTEL y exigir criterios de interoperabilidad y seguridad antes de comprar",
+        "text": "Coordinar con la rectoría del Ministerio de Infraestructura y Tecnología y exigir criterios de interoperabilidad y seguridad antes de comprar",
         "delta": { "legality": 24, "institutionalReputation": 18, "budget": 8 },
         "xpReward": 80,
-        "educationalFeedback": "✅ Correcto. La LOTDA asigna al MINTEL la rectoría para transversalizar la adopción tecnológica. Coordinar y exigir interoperabilidad y seguridad evita comprar una isla tecnológica cara e incompatible. La prisa política no justifica saltarse la gobernanza.",
+        "educationalFeedback": "✅ Correcto. La LOTDA asigna al Ministerio de Infraestructura y Tecnología la rectoría para transversalizar la adopción tecnológica. Coordinar y exigir interoperabilidad y seguridad evita comprar una isla tecnológica cara e incompatible. La prisa política no justifica saltarse la gobernanza.",
         "isCorrect": true,
-        "legalReference": "LOTDA — rectoría del MINTEL"
+        "legalReference": "LOTDA — rectoría del Ministerio de Infraestructura y Tecnología"
       },
       {
         "id": "LOTDA024-B",

@@ -2,7 +2,7 @@
   {
     "id": "PA001",
     "title": "Alcalde exige trámite en papel cuando existe sistema digital",
-    "description": "El Alcalde del Municipio de Latacunga ordena tramitar permisos de construcción en papel con cinco firmas presenciales, aunque existe un sistema digital del SNAP implementado.",
+    "description": "El Alcalde del Municipio de Latacunga ordena tramitar permisos de construcción en papel con cinco firmas presenciales, aunque existe un sistema digital de la Secretaría General de la Administración Pública implementado.",
     "category": "digital-government",
     "npcId": "citizen-003",
     "requiredRank": "auxiliary",
@@ -10,13 +10,13 @@
     "tags": [
       "modelo-burocrático",
       "transformación-digital",
-      "SNAP",
+      "Secretaría General de la Administración Pública",
       "COA"
     ],
     "options": [
       {
         "id": "PA001-A",
-        "text": "Informar al Alcalde que el COA obliga a aceptar documentos digitales y proponer migrar al sistema del SNAP",
+        "text": "Informar al Alcalde que el COA obliga a aceptar documentos digitales y proponer migrar al sistema de la Secretaría General de la Administración Pública",
         "delta": {
           "citizenSatisfaction": 10,
           "legality": 15,
@@ -24,9 +24,9 @@
           "budget": 5
         },
         "xpReward": 45,
-        "educationalFeedback": "✅ Correcto. El COA (Art. 162) reconoce plena validez a los documentos electrónicos. El modelo burocrático clásico basado en papel es ineficiente frente al modelo gerencial que privilegia resultados y simplificación. El SNAP emite normas técnicas de obligatorio cumplimiento.",
+        "educationalFeedback": "✅ Correcto. El COA (Art. 162) reconoce plena validez a los documentos electrónicos. El modelo burocrático clásico basado en papel es ineficiente frente al modelo gerencial que privilegia resultados y simplificación. La Secretaría General de la Administración Pública emite normas técnicas de obligatorio cumplimiento.",
         "isCorrect": true,
-        "legalReference": "COA Art. 162, Ley de Comercio Electrónico Art. 8, SNAP Norma Técnica"
+        "legalReference": "COA Art. 162, Ley de Comercio Electrónico Art. 8, Secretaría General de la Administración Pública Norma Técnica"
       },
       {
         "id": "PA001-B",
@@ -58,7 +58,7 @@
       },
       {
         "id": "PA001-D",
-        "text": "Elevar un informe técnico-jurídico al Concejo Municipal y al SNAP documentando el incumplimiento",
+        "text": "Elevar un informe técnico-jurídico al Concejo Municipal y a la Secretaría General de la Administración Pública documentando el incumplimiento",
         "delta": {
           "citizenSatisfaction": 8,
           "legality": 18,
@@ -66,9 +66,9 @@
           "budget": 3
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ El enfoque de gobernanza exige rendición de cuentas horizontal. El SNAP tiene competencia para emitir directrices vinculantes sobre simplificación de trámites. Esta acción protege al funcionario y a la institución.",
+        "educationalFeedback": "✅ El enfoque de gobernanza exige rendición de cuentas horizontal. La Secretaría General de la Administración Pública tiene competencia para emitir directrices vinculantes sobre simplificación de trámites. Esta acción protege al funcionario y a la institución.",
         "isCorrect": true,
-        "legalReference": "Ley del SNAP Art. 51, COA Art. 31, Constitución Art. 209"
+        "legalReference": "normativa de la Secretaría General de la Administración Pública, Art. 51, COA Art. 31, Constitución Art. 209"
       }
     ]
   },
@@ -214,14 +214,14 @@
         "xpReward": 60,
         "educationalFeedback": "✅ Los portales de datos abiertos son un pilar del gobierno abierto. Ecuador tiene el portal datos.gob.ec. Publicar en formatos reutilizables permite a academia, periodistas y ciudadanos hacer auditoría social.",
         "isCorrect": true,
-        "legalReference": "LOTAIP Art. 7, datos.gob.ec, Resolución SNAP-SGTICK-2021"
+        "legalReference": "LOTAIP Art. 7, datos.gob.ec, Resolución Norma Técnica de Simplificación de Trámites"
       }
     ]
   },
   {
     "id": "PA004",
     "title": "Implementación de trámite en línea rechazada por funcionarios",
-    "description": "El MINTEL propone digitalizar licencias de funcionamiento. Los servidores resisten argumentando que 'el sistema fallará', 'los ciudadanos no saben usar internet' y 'nos quitarán el trabajo'.",
+    "description": "El Ministerio de Infraestructura y Tecnología propone digitalizar licencias de funcionamiento. Los servidores resisten argumentando que 'el sistema fallará', 'los ciudadanos no saben usar internet' y 'nos quitarán el trabajo'.",
     "category": "digital-government",
     "npcId": "citizen-004",
     "requiredRank": "auxiliary",
@@ -229,7 +229,7 @@
     "tags": [
       "transformación-digital",
       "gobierno-electrónico",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "gestión-del-cambio"
     ],
     "options": [
@@ -257,9 +257,9 @@
           "budget": -2
         },
         "xpReward": 5,
-        "educationalFeedback": "❌ La transformación digital del Estado es mandato legal, no opcional. El MINTEL establece plazos obligatorios. Esperar consenso total bloquea la modernización. La resistencia al cambio se gestiona, no se veta.",
+        "educationalFeedback": "❌ La transformación digital del Estado es mandato legal, no opcional. El Ministerio de Infraestructura y Tecnología establece plazos obligatorios. Esperar consenso total bloquea la modernización. La resistencia al cambio se gestiona, no se veta.",
         "isCorrect": false,
-        "legalReference": "MINTEL Acuerdo de Gobierno Digital, Decreto 1014"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Acuerdo de Gobierno Digital, Decreto 1014"
       },
       {
         "id": "PA004-C",
@@ -285,9 +285,9 @@
           "budget": -1
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ El enfoque de gobernanza basado en evidencia recomienda pilotos antes de implementaciones masivas. Estonia y Uruguay usaron este método. El SNAP tiene el Laboratorio de Gobierno para probar innovaciones. Este enfoque reduce riesgos y genera datos reales.",
+        "educationalFeedback": "✅ El enfoque de gobernanza basado en evidencia recomienda pilotos antes de implementaciones masivas. Estonia y Uruguay usaron este método. La Secretaría General de la Administración Pública tiene el Laboratorio de Gobierno para probar innovaciones. Este enfoque reduce riesgos y genera datos reales.",
         "isCorrect": true,
-        "legalReference": "SNAP Laboratorio de Gobierno, Decreto 1384, Carta Iberoamericana de Gobierno Electrónico"
+        "legalReference": "Secretaría General de la Administración Pública Laboratorio de Gobierno, Decreto 1384, Carta Iberoamericana de Gobierno Electrónico"
       }
     ]
   },
@@ -650,7 +650,7 @@
           "budget": -2
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ La alineación entre evaluación individual y metas institucionales es la mejor práctica del modelo gerencial. La SENPLADES promueve indicadores vinculados al Plan Nacional. Capacitar evaluadores reduce sesgos y garantiza objetividad, lo que legitima el proceso ante el sindicato.",
+        "educationalFeedback": "✅ La alineación entre evaluación individual y metas institucionales es la mejor práctica del modelo gerencial. La Secretaría Nacional de Planificación promueve indicadores vinculados al Plan Nacional. Capacitar evaluadores reduce sesgos y garantiza objetividad, lo que legitima el proceso ante el sindicato.",
         "isCorrect": true,
         "legalReference": "LOSEP Art. 77, Plan Nacional de Desarrollo, Norma de Evaluación del Desempeño LOSEP"
       }
@@ -723,9 +723,9 @@
           "budget": -2
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ Además de cumplir la ley, capacitar al equipo evita que el problema se repita. El MINTEL ofrece programas de capacitación en firma electrónica para servidores públicos. Esta acción contribuye a la fase de 'transacción' del gobierno electrónico, donde los trámites completos se realizan en línea.",
+        "educationalFeedback": "✅ Además de cumplir la ley, capacitar al equipo evita que el problema se repita. El Ministerio de Infraestructura y Tecnología ofrece programas de capacitación en firma electrónica para servidores públicos. Esta acción contribuye a la fase de 'transacción' del gobierno electrónico, donde los trámites completos se realizan en línea.",
         "isCorrect": true,
-        "legalReference": "Ley de Comercio Electrónico Art. 14, MINTEL Programa de Capacitación Digital"
+        "legalReference": "Ley de Comercio Electrónico Art. 14, Ministerio de Infraestructura y Tecnología Programa de Capacitación Digital"
       }
     ]
   },
@@ -796,9 +796,9 @@
           "budget": -1
         },
         "xpReward": 65,
-        "educationalFeedback": "✅ Resolver el caso inmediato Y reportarlo para mejorar el sistema es la mejor práctica de gobernanza. El diseño de servicios públicos centrado en el ciudadano (human-centered design) exige identificar y corregir barreras sistémicas. El Laboratorio de Gobierno del SNAP promueve esta mejora continua.",
+        "educationalFeedback": "✅ Resolver el caso inmediato Y reportarlo para mejorar el sistema es la mejor práctica de gobernanza. El diseño de servicios públicos centrado en el ciudadano (human-centered design) exige identificar y corregir barreras sistémicas. El Laboratorio de Gobierno de la Secretaría General de la Administración Pública promueve esta mejora continua.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 35, SNAP Laboratorio de Gobierno, Plan Nacional de Gobierno Digital"
+        "legalReference": "Constitución Art. 35, Secretaría General de la Administración Pública Laboratorio de Gobierno, Plan Nacional de Gobierno Digital"
       }
     ]
   },
@@ -828,9 +828,9 @@
           "budget": -8
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ Estonia es el referente mundial de gobierno digital: el 99% de sus servicios están en línea gracias a X-Road, su plataforma de interoperabilidad. En Ecuador, el Ministerio de Telecomunicaciones impulsa la Plataforma de Interoperabilidad del Estado (PIDE) con el mismo principio: cada ciudadano no debería presentar un documento que el Estado ya tiene.",
+        "educationalFeedback": "✅ Estonia es el referente mundial de gobierno digital: el 99% de sus servicios están en línea gracias a X-Road, su plataforma de interoperabilidad. En Ecuador, el Ministerio de Infraestructura y Tecnología impulsa la Plataforma de Interoperabilidad del Estado (PIDE) con el mismo principio: cada ciudadano no debería presentar un documento que el Estado ya tiene.",
         "isCorrect": true,
-        "legalReference": "MINTEL - PIDE Ecuador, Decreto 1384, Carta Iberoamericana de Gobierno Electrónico"
+        "legalReference": "Ministerio de Infraestructura y Tecnología - PIDE Ecuador, Decreto 1384, Carta Iberoamericana de Gobierno Electrónico"
       },
       {
         "id": "PA012-B",
@@ -844,7 +844,7 @@
         "xpReward": 5,
         "educationalFeedback": "❌ Los sistemas aislados obligan al ciudadano a llevar documentos de institución en institución, vulnerando el principio de eficiencia. El costo de mantener sistemas desconectados supera al de integrarlos. El COA Art. 42 ya prohíbe pedir documentos que el Estado tiene: esto requiere interoperabilidad técnica para cumplirse.",
         "isCorrect": false,
-        "legalReference": "COA Art. 42, MINTEL Plan de Interoperabilidad"
+        "legalReference": "COA Art. 42, Ministerio de Infraestructura y Tecnología Plan de Interoperabilidad"
       },
       {
         "id": "PA012-C",
@@ -872,14 +872,14 @@
         "xpReward": 70,
         "educationalFeedback": "✅ La mejor práctica internacional es aprender de modelos exitosos y adaptarlos al contexto local. Ecuador ya tiene la PIDE (Plataforma de Interoperabilidad del Estado) que sigue este principio. Uruguay con su Agencia de Gobierno Electrónico (AGESIC) y Colombia con GovTech son referentes latinoamericanos que adaptaron exitosamente modelos nórdicos.",
         "isCorrect": true,
-        "legalReference": "MINTEL - PIDE, Decreto 1384, CEPAL Estudio Gobierno Digital Ecuador 2023"
+        "legalReference": "Ministerio de Infraestructura y Tecnología - PIDE, Decreto 1384, CEPAL Estudio Gobierno Digital Ecuador 2023"
       }
     ]
   },
   {
     "id": "PA013",
     "title": "Innovación cívica: hackatón de datos abiertos",
-    "description": "El SNAP propone organizar un hackatón donde la ciudadanía y empresas tecnológicas usen datos abiertos del Estado para crear soluciones. Tu director dice que 'es una pérdida de tiempo' y que 'los datos son confidenciales'.",
+    "description": "La Secretaría General de la Administración Pública propone organizar un hackatón donde la ciudadanía y empresas tecnológicas usen datos abiertos del Estado para crear soluciones. Tu director dice que 'es una pérdida de tiempo' y que 'los datos son confidenciales'.",
     "category": "citizen-participation",
     "npcId": "citizen-001",
     "requiredRank": "analyst",
@@ -943,16 +943,16 @@
           "budget": -4
         },
         "xpReward": 70,
-        "educationalFeedback": "✅ Involucrar universidades fortalece el ecosistema de innovación pública. ESPOL, UDLA y la UEES han participado en iniciativas similares. Comprometerse a implementar las mejores soluciones es la diferencia entre un hackatón simbólico y uno transformador. El SNAP puede certificar las soluciones adoptadas como buenas prácticas de gobierno abierto.",
+        "educationalFeedback": "✅ Involucrar universidades fortalece el ecosistema de innovación pública. ESPOL, UDLA y la UEES han participado en iniciativas similares. Comprometerse a implementar las mejores soluciones es la diferencia entre un hackatón simbólico y uno transformador. La Secretaría General de la Administración Pública puede certificar las soluciones adoptadas como buenas prácticas de gobierno abierto.",
         "isCorrect": true,
-        "legalReference": "OGP Plan Ecuador, SNAP Laboratorio de Gobierno, Ley de Educación Superior Art. 8"
+        "legalReference": "OGP Plan Ecuador, Secretaría General de la Administración Pública Laboratorio de Gobierno, Ley de Educación Superior Art. 8"
       }
     ]
   },
   {
     "id": "PA014",
     "title": "Gobernanza multinivel: conflicto entre GAD y Gobierno Central",
-    "description": "El GAD Municipal de Cuenca implementó un sistema propio de trámites digitales que es incompatible con la plataforma nacional del MINTEL. El Alcalde se niega a migrar al sistema nacional argumentando autonomía municipal.",
+    "description": "El GAD Municipal de Cuenca implementó un sistema propio de trámites digitales que es incompatible con la plataforma nacional del Ministerio de Infraestructura y Tecnología. El Alcalde se niega a migrar al sistema nacional argumentando autonomía municipal.",
     "category": "digital-government",
     "npcId": "citizen-003",
     "requiredRank": "analyst",
@@ -960,7 +960,7 @@
     "tags": [
       "gobernanza-multinivel",
       "COOTAD",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "autonomía",
       "interoperabilidad"
     ],
@@ -975,9 +975,9 @@
           "budget": -3
         },
         "xpReward": 8,
-        "educationalFeedback": "❌ La autonomía municipal (COOTAD Art. 5) no es absoluta. El Art. 238 de la Constitución establece que los GAD son autónomos pero forman parte del Estado unitario. Las normas técnicas del MINTEL sobre interoperabilidad son de cumplimiento nacional. La fragmentación de sistemas perjudica al ciudadano que usa servicios de múltiples niveles de gobierno.",
+        "educationalFeedback": "❌ La autonomía municipal (COOTAD Art. 5) no es absoluta. El Art. 238 de la Constitución establece que los GAD son autónomos pero forman parte del Estado unitario. Las normas técnicas del Ministerio de Infraestructura y Tecnología sobre interoperabilidad son de cumplimiento nacional. La fragmentación de sistemas perjudica al ciudadano que usa servicios de múltiples niveles de gobierno.",
         "isCorrect": false,
-        "legalReference": "Constitución Art. 238, COOTAD Art. 5, MINTEL Norma de Interoperabilidad"
+        "legalReference": "Constitución Art. 238, COOTAD Art. 5, Ministerio de Infraestructura y Tecnología Norma de Interoperabilidad"
       },
       {
         "id": "PA014-B",
@@ -989,9 +989,9 @@
           "budget": -5
         },
         "xpReward": 10,
-        "educationalFeedback": "⚠️ Aunque el sistema nacional es obligatorio, imponer la migración sin transición puede interrumpir servicios ciudadanos. El enfoque de gobernanza multinivel requiere negociación y coordinación. El MINTEL puede establecer plazos razonables respetando los procesos del GAD.",
+        "educationalFeedback": "⚠️ Aunque el sistema nacional es obligatorio, imponer la migración sin transición puede interrumpir servicios ciudadanos. El enfoque de gobernanza multinivel requiere negociación y coordinación. El Ministerio de Infraestructura y Tecnología puede establecer plazos razonables respetando los procesos del GAD.",
         "isCorrect": false,
-        "legalReference": "COOTAD Art. 238, MINTEL Acuerdo de Gobierno Digital"
+        "legalReference": "COOTAD Art. 238, Ministerio de Infraestructura y Tecnología Acuerdo de Gobierno Digital"
       },
       {
         "id": "PA014-C",
@@ -1003,13 +1003,13 @@
           "budget": -2
         },
         "xpReward": 45,
-        "educationalFeedback": "✅ El enfoque de gobernanza reconoce que los cambios sistémicos requieren tiempo. Una solución de interoperabilidad temporal que permita que ambos sistemas compartan datos mientras se realiza la migración gradual es técnica y políticamente viable. El MINTEL puede suscribir un convenio específico con el GAD de Cuenca.",
+        "educationalFeedback": "✅ El enfoque de gobernanza reconoce que los cambios sistémicos requieren tiempo. Una solución de interoperabilidad temporal que permita que ambos sistemas compartan datos mientras se realiza la migración gradual es técnica y políticamente viable. El Ministerio de Infraestructura y Tecnología puede suscribir un convenio específico con el GAD de Cuenca.",
         "isCorrect": true,
-        "legalReference": "COOTAD Art. 262, MINTEL Norma de Interoperabilidad, Convenio MINTEL-GAD"
+        "legalReference": "COOTAD Art. 262, Ministerio de Infraestructura y Tecnología Norma de Interoperabilidad, Convenio Ministerio de Infraestructura y Tecnología-GAD"
       },
       {
         "id": "PA014-D",
-        "text": "Usar el modelo de gobernanza multinivel: mesa técnica MINTEL-GAD-SNAP para diseñar una solución conjunta",
+        "text": "Usar el modelo de gobernanza multinivel: mesa técnica Ministerio de Infraestructura y Tecnología-GAD-Secretaría General de la Administración Pública para diseñar una solución conjunta",
         "delta": {
           "citizenSatisfaction": 16,
           "legality": 15,
@@ -1017,9 +1017,9 @@
           "budget": -3
         },
         "xpReward": 65,
-        "educationalFeedback": "✅ El enfoque de gobernanza en red reemplaza la jerarquía vertical con coordinación horizontal. Una mesa técnica entre MINTEL, SNAP y el GAD puede generar una solución que respete la inversión municipal y cumpla los estándares nacionales. España con su modelo de federalismo digital y Colombia con Govtech son referentes de esta coordinación multinivel.",
+        "educationalFeedback": "✅ El enfoque de gobernanza en red reemplaza la jerarquía vertical con coordinación horizontal. Una mesa técnica entre Ministerio de Infraestructura y Tecnología, Secretaría General de la Administración Pública y el GAD puede generar una solución que respete la inversión municipal y cumpla los estándares nacionales. España con su modelo de federalismo digital y Colombia con Govtech son referentes de esta coordinación multinivel.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 225, COOTAD Art. 262, MINTEL - Plan de Interoperabilidad"
+        "legalReference": "Constitución Art. 225, COOTAD Art. 262, Ministerio de Infraestructura y Tecnología - Plan de Interoperabilidad"
       }
     ]
   }

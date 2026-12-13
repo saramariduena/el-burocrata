@@ -9,10 +9,10 @@
     "difficulty": "normal",
     "tags": [
       "ventanilla-única",
-      "SNAP",
+      "Secretaría General de la Administración Pública",
       "Ley-Comercio-Electrónico",
       "trámites",
-      "MINTEL"
+      "Ministerio de Infraestructura y Tecnología"
     ],
     "options": [
       {
@@ -24,9 +24,9 @@
           "budget": -10
         },
         "xpReward": 45,
-        "educationalFeedback": "✅ Decisión estratégica correcta. El Plan Nacional de Gobierno Digital 2022-2025 del MINTEL exige la digitalización progresiva de trámites. La Ley de Comercio Electrónico, Firmas y Mensajes de Datos (2002, actualizada) otorga validez legal a los trámites digitales. Iniciar por los de mayor demanda maximiza el impacto ciudadano.",
+        "educationalFeedback": "✅ Decisión estratégica correcta. El Plan Nacional de Gobierno Digital 2022-2025 del Ministerio de Infraestructura y Tecnología exige la digitalización progresiva de trámites. La Ley de Comercio Electrónico, Firmas y Mensajes de Datos (2002, actualizada) otorga validez legal a los trámites digitales. Iniciar por los de mayor demanda maximiza el impacto ciudadano.",
         "isCorrect": true,
-        "legalReference": "Ley Comercio Electrónico 2002, MINTEL Plan Gobierno Digital 2022-2025, Decreto 1011"
+        "legalReference": "Ley Comercio Electrónico 2002, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital 2022-2025, Decreto 1011"
       },
       {
         "id": "DG001-B",
@@ -38,9 +38,9 @@
           "legality": -5
         },
         "xpReward": 15,
-        "educationalFeedback": "❌ Riesgoso. El Decreto Ejecutivo 1011 y las normas SNAP exigen evaluaciones de impacto antes de cambios masivos en servicios públicos. Los proyectos grandes de TI en el sector público tienen alta tasa de fracaso. Sin piloto, el riesgo de incumplir los estándares del SNAP (Secretaría Nacional de la Administración Pública) es alto.",
+        "educationalFeedback": "❌ Riesgoso. El Decreto Ejecutivo 1011 y las normas Secretaría General de la Administración Pública exigen evaluaciones de impacto antes de cambios masivos en servicios públicos. Los proyectos grandes de TI en el sector público tienen alta tasa de fracaso. Sin piloto, el riesgo de incumplir los estándares de la Secretaría General de la Administración Pública (Secretaría Nacional de la Administración Pública) es alto.",
         "isCorrect": false,
-        "legalReference": "SNAP Norma Técnica de Simplificación de Trámites, Decreto 1011"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica de Simplificación de Trámites, Decreto 1011"
       },
       {
         "id": "DG001-C",
@@ -53,20 +53,20 @@
         "xpReward": 5,
         "educationalFeedback": "❌ Decisión miope y potencialmente incumplida. El Plan Nacional de Gobierno Digital 2022-2025 obliga a las instituciones públicas a digitalizar trámites. La COA Art. 31 establece el derecho ciudadano a servicios eficientes. Rechazar la digitalización puede ser observado por la Contraloría General como gestión deficiente.",
         "isCorrect": false,
-        "legalReference": "COA Art. 31, MINTEL Plan Gobierno Digital 2022-2025"
+        "legalReference": "COA Art. 31, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital 2022-2025"
       },
       {
         "id": "DG001-D",
-        "text": "Aprobar el piloto con métricas de éxito medibles y reportar al MINTEL",
+        "text": "Aprobar el piloto con métricas de éxito medibles y reportar al Ministerio de Infraestructura y Tecnología",
         "delta": {
           "citizenSatisfaction": 15,
           "institutionalReputation": 20,
           "budget": -12
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Excelente. Definir métricas (tiempo de respuesta, satisfacción, uso digital vs. presencial) cumple con el Reglamento para la Gestión Pública Orientada a Resultados. Reportar al MINTEL cumple con las obligaciones del Plan Nacional de Gobierno Digital. La Norma Técnica de Simplificación de Trámites del SNAP exige evidencia de mejora.",
+        "educationalFeedback": "✅ Excelente. Definir métricas (tiempo de respuesta, satisfacción, uso digital vs. presencial) cumple con el Reglamento para la Gestión Pública Orientada a Resultados. Reportar al Ministerio de Infraestructura y Tecnología cumple con las obligaciones del Plan Nacional de Gobierno Digital. La Norma Técnica de Simplificación de Trámites de la Secretaría General de la Administración Pública exige evidencia de mejora.",
         "isCorrect": true,
-        "legalReference": "SNAP Norma Técnica Simplificación Trámites, MINTEL Plan Gobierno Digital 2022-2025, COA Art. 31"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica Simplificación Trámites, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital 2022-2025, COA Art. 31"
       }
     ]
   },
@@ -108,9 +108,9 @@
           "institutionalReputation": 12
         },
         "xpReward": 40,
-        "educationalFeedback": "✅ Correcto. El COA Art. 31 y la Constitución Art. 35 obligan a la atención prioritaria a grupos vulnerables. El Plan Nacional de Gobierno Digital del MINTEL establece que la digitalización debe mantener canales alternativos para poblaciones con brecha digital. El servidor público tiene el deber de facilitar el acceso al servicio.",
+        "educationalFeedback": "✅ Correcto. El COA Art. 31 y la Constitución Art. 35 obligan a la atención prioritaria a grupos vulnerables. El Plan Nacional de Gobierno Digital del Ministerio de Infraestructura y Tecnología establece que la digitalización debe mantener canales alternativos para poblaciones con brecha digital. El servidor público tiene el deber de facilitar el acceso al servicio.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 35, 36, COA Art. 31, MINTEL Plan Gobierno Digital"
+        "legalReference": "Constitución Art. 35, 36, COA Art. 31, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital"
       },
       {
         "id": "DG002-C",
@@ -121,9 +121,9 @@
           "institutionalReputation": 6
         },
         "xpReward": 30,
-        "educationalFeedback": "Válido pero incompleto. Los Centros de Atención Ciudadana del SNAP son el canal oficial para apoyo digital. Sin embargo, derivar a una adulta mayor a otro lugar puede violar el derecho a atención prioritaria en el mismo punto (Constitución Art. 35). Debe al menos verificar que el centro esté cerca y asistirle si no puede movilizarse.",
+        "educationalFeedback": "Válido pero incompleto. Los Centros de Atención Ciudadana de la Secretaría General de la Administración Pública son el canal oficial para apoyo digital. Sin embargo, derivar a una adulta mayor a otro lugar puede violar el derecho a atención prioritaria en el mismo punto (Constitución Art. 35). Debe al menos verificar que el centro esté cerca y asistirle si no puede movilizarse.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 35, 36, SNAP Centros de Atención"
+        "legalReference": "Constitución Art. 35, 36, Secretaría General de la Administración Pública Centros de Atención"
       },
       {
         "id": "DG002-D",
@@ -136,7 +136,7 @@
         "xpReward": 50,
         "educationalFeedback": "✅ Excelente visión sistémica. La Constitución Art. 35-38 establece derechos amplios para adultos mayores. El COA Art. 31 y la Ley del Anciano exigen atención prioritaria sistemática, no caso por caso. Proponer un canal permanente cumple con la obligación institucional y anticipa el deber de no discriminar en servicios públicos.",
         "isCorrect": true,
-        "legalReference": "Constitución Art. 35-38, COA Art. 31, Ley del Anciano Art. 8, MINTEL Plan Gobierno Digital"
+        "legalReference": "Constitución Art. 35-38, COA Art. 31, Ley del Anciano Art. 8, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital"
       }
     ]
   },
@@ -168,7 +168,7 @@
         "xpReward": 10,
         "educationalFeedback": "❌ Incorrecto. Ceder a la desinformación del proveedor incumple la obligación institucional de usar firma electrónica establecida en el Plan Nacional de Gobierno Digital. La Ley de Comercio Electrónico, Firmas y Mensajes de Datos (Art. 14) establece plena equivalencia jurídica con la firma manuscrita.",
         "isCorrect": false,
-        "legalReference": "Ley Comercio Electrónico Art. 14, MINTEL Plan Gobierno Digital"
+        "legalReference": "Ley Comercio Electrónico Art. 14, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital"
       },
       {
         "id": "DG003-B",
@@ -207,7 +207,7 @@
           "budget": -2
         },
         "xpReward": 50,
-        "educationalFeedback": "✅ Excelente. Resolver el caso y comunicar masivamente cumple la obligación de difundir el marco normativo. La Ley de Comercio Electrónico Arts. 14 y 15 establecen la equivalencia jurídica. El BCE emite certificados de firma electrónica. ARCOTEL y MINTEL tienen rol de supervisión. La circular previene casos futuros.",
+        "educationalFeedback": "✅ Excelente. Resolver el caso y comunicar masivamente cumple la obligación de difundir el marco normativo. La Ley de Comercio Electrónico Arts. 14 y 15 establecen la equivalencia jurídica. El BCE emite certificados de firma electrónica. ARCOTEL y Ministerio de Infraestructura y Tecnología tienen rol de supervisión. La circular previene casos futuros.",
         "isCorrect": true,
         "legalReference": "Ley Comercio Electrónico Art. 14, 15, BCE, ARCOTEL, LOSNCP Art. 69"
       }
@@ -225,7 +225,7 @@
       "interoperabilidad",
       "DIGERCIC",
       "MSP",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "datos-ciudadanos"
     ],
     "options": [
@@ -237,13 +237,13 @@
           "institutionalReputation": -10
         },
         "xpReward": 5,
-        "educationalFeedback": "❌ Incumplimiento normativo. El Plan Nacional de Gobierno Digital y la COA Art. 31 exigen eficiencia en los servicios públicos. El principio de no pedir al ciudadano lo que el Estado ya tiene está consagrado en la Norma Técnica de Simplificación de Trámites del SNAP. La resistencia al cambio no es justificación válida.",
+        "educationalFeedback": "❌ Incumplimiento normativo. El Plan Nacional de Gobierno Digital y la COA Art. 31 exigen eficiencia en los servicios públicos. El principio de no pedir al ciudadano lo que el Estado ya tiene está consagrado en la Norma Técnica de Simplificación de Trámites de la Secretaría General de la Administración Pública. La resistencia al cambio no es justificación válida.",
         "isCorrect": false,
-        "legalReference": "COA Art. 31, SNAP Norma Técnica Simplificación, MINTEL Plan Gobierno Digital"
+        "legalReference": "COA Art. 31, Secretaría General de la Administración Pública Norma Técnica Simplificación, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital"
       },
       {
         "id": "DG004-B",
-        "text": "Crear una API de intercambio de datos entre DIGERCIC y MSP bajo protocolo del MINTEL",
+        "text": "Crear una API de intercambio de datos entre DIGERCIC y MSP bajo protocolo del Ministerio de Infraestructura y Tecnología",
         "delta": {
           "citizenSatisfaction": 20,
           "legality": 10,
@@ -251,9 +251,9 @@
           "budget": -15
         },
         "xpReward": 60,
-        "educationalFeedback": "✅ Excelente. Las APIs de interoperabilidad son el estándar técnico del MINTEL para el intercambio seguro de datos entre entidades públicas ecuatorianas. El Plan Nacional de Gobierno Digital establece la interoperabilidad como eje estratégico. Debe incluir evaluación de impacto en privacidad (LOPDP Art. 26) pues se comparten datos personales.",
+        "educationalFeedback": "✅ Excelente. Las APIs de interoperabilidad son el estándar técnico del Ministerio de Infraestructura y Tecnología para el intercambio seguro de datos entre entidades públicas ecuatorianas. El Plan Nacional de Gobierno Digital establece la interoperabilidad como eje estratégico. Debe incluir evaluación de impacto en privacidad (LOPDP Art. 26) pues se comparten datos personales.",
         "isCorrect": true,
-        "legalReference": "MINTEL Plan Gobierno Digital, LOPDP Art. 26, COA Art. 31"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Plan Gobierno Digital, LOPDP Art. 26, COA Art. 31"
       },
       {
         "id": "DG004-C",
@@ -265,9 +265,9 @@
           "legality": -5
         },
         "xpReward": 20,
-        "educationalFeedback": "Técnicamente posible pero políticamente complejo. Las migraciones masivas en el sector público ecuatoriano deben pasar por aprobación del MINTEL y la Contraloría General. El riesgo de interrupción de servicios durante la migración afecta a millones de ciudadanos. La interoperabilidad mediante estándares abiertos es más pragmática.",
+        "educationalFeedback": "Técnicamente posible pero políticamente complejo. Las migraciones masivas en el sector público ecuatoriano deben pasar por aprobación del Ministerio de Infraestructura y Tecnología y la Contraloría General. El riesgo de interrupción de servicios durante la migración afecta a millones de ciudadanos. La interoperabilidad mediante estándares abiertos es más pragmática.",
         "isCorrect": false,
-        "legalReference": "MINTEL Plan Gobierno Digital, Contraloría General Resoluciones"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Plan Gobierno Digital, Contraloría General Resoluciones"
       },
       {
         "id": "DG004-D",
@@ -279,23 +279,23 @@
           "budget": -18
         },
         "xpReward": 70,
-        "educationalFeedback": "✅ Brillante. El principio 'once-only' o 'una sola vez' está expresamente en la Norma Técnica de Simplificación de Trámites del SNAP: el Estado no puede pedir lo que ya tiene. La LOPDP Art. 17 y 18 establecen el principio de minimización de datos. El MINTEL lidera técnicamente esta interoperabilidad entre DIGERCIC y todas las entidades.",
+        "educationalFeedback": "✅ Brillante. El principio 'once-only' o 'una sola vez' está expresamente en la Norma Técnica de Simplificación de Trámites de la Secretaría General de la Administración Pública: el Estado no puede pedir lo que ya tiene. La LOPDP Art. 17 y 18 establecen el principio de minimización de datos. El Ministerio de Infraestructura y Tecnología lidera técnicamente esta interoperabilidad entre DIGERCIC y todas las entidades.",
         "isCorrect": true,
-        "legalReference": "SNAP Norma Técnica Simplificación, LOPDP Art. 17, 18, MINTEL Plan Gobierno Digital"
+        "legalReference": "Secretaría General de la Administración Pública Norma Técnica Simplificación, LOPDP Art. 17, 18, Ministerio de Infraestructura y Tecnología Plan Gobierno Digital"
       }
     ]
   },
   {
     "id": "DG005",
     "title": "Migración a la nube gubernamental",
-    "description": "El contrato de servidores físicos termina en 3 meses. El MINTEL acaba de certificar a NubeGov Solutions para el sector público ecuatoriano. Debes decidir entre renovar contrato, comprar equipos o migrar a la nube.",
+    "description": "El contrato de servidores físicos termina en 3 meses. El Ministerio de Infraestructura y Tecnología acaba de certificar a NubeGov Solutions para el sector público ecuatoriano. Debes decidir entre renovar contrato, comprar equipos o migrar a la nube.",
     "category": "digital-government",
     "npcId": "supplier-002",
     "requiredRank": "analyst",
     "difficulty": "hard",
     "tags": [
       "nube",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "LOPDP",
       "infraestructura",
       "continuidad",
@@ -310,9 +310,9 @@
           "budget": -15
         },
         "xpReward": 10,
-        "educationalFeedback": "❌ Decisión conservadora que frena la modernización. El Plan Nacional de Gobierno Digital del MINTEL promueve la nube como modelo prioritario. Renovar infraestructura obsoleta puede ser observado por la Contraloría General como uso ineficiente de recursos públicos. Además, incumple la directiva de modernización tecnológica del SNAP.",
+        "educationalFeedback": "❌ Decisión conservadora que frena la modernización. El Plan Nacional de Gobierno Digital del Ministerio de Infraestructura y Tecnología promueve la nube como modelo prioritario. Renovar infraestructura obsoleta puede ser observado por la Contraloría General como uso ineficiente de recursos públicos. Además, incumple la directiva de modernización tecnológica de la Secretaría General de la Administración Pública.",
         "isCorrect": false,
-        "legalReference": "MINTEL Plan Gobierno Digital 2022-2025, Contraloría General"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Plan Gobierno Digital 2022-2025, Contraloría General"
       },
       {
         "id": "DG005-B",
@@ -323,13 +323,13 @@
           "legality": 5
         },
         "xpReward": 15,
-        "educationalFeedback": "Alto costo sin beneficio claro. Comprar servidores requiere proceso SERCOP y puede ser cuestionado por la Contraloría si hay alternativas más económicas certificadas. Solo justificable para sistemas con clasificación de seguridad nacional. El MINTEL ha establecido proveedores de nube certificados para reducir este costo.",
+        "educationalFeedback": "Alto costo sin beneficio claro. Comprar servidores requiere proceso SERCOP y puede ser cuestionado por la Contraloría si hay alternativas más económicas certificadas. Solo justificable para sistemas con clasificación de seguridad nacional. El Ministerio de Infraestructura y Tecnología ha establecido proveedores de nube certificados para reducir este costo.",
         "isCorrect": false,
-        "legalReference": "LOSNCP (proceso SERCOP), MINTEL Certificación Proveedores Nube"
+        "legalReference": "LOSNCP (proceso SERCOP), Ministerio de Infraestructura y Tecnología Certificación Proveedores Nube"
       },
       {
         "id": "DG005-C",
-        "text": "Migrar a nube con proveedor certificado por MINTEL, evaluando soberanía de datos",
+        "text": "Migrar a nube con proveedor certificado por Ministerio de Infraestructura y Tecnología, evaluando soberanía de datos",
         "delta": {
           "citizenSatisfaction": 10,
           "institutionalReputation": 15,
@@ -337,9 +337,9 @@
           "legality": 10
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Correcto. El MINTEL certifica proveedores de nube para el sector público. La LOPDP Art. 49 regula la transferencia internacional de datos: los datos de ciudadanos ecuatorianos deben tener protección equivalente. Evaluar que el proveedor tenga centros de datos con soberanía adecuada es obligatorio según la normativa.",
+        "educationalFeedback": "✅ Correcto. El Ministerio de Infraestructura y Tecnología certifica proveedores de nube para el sector público. La LOPDP Art. 49 regula la transferencia internacional de datos: los datos de ciudadanos ecuatorianos deben tener protección equivalente. Evaluar que el proveedor tenga centros de datos con soberanía adecuada es obligatorio según la normativa.",
         "isCorrect": true,
-        "legalReference": "MINTEL Certificación Nube, LOPDP Art. 49, LOSNCP"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Certificación Nube, LOPDP Art. 49, LOSNCP"
       },
       {
         "id": "DG005-D",
@@ -351,9 +351,9 @@
           "legality": 12
         },
         "xpReward": 65,
-        "educationalFeedback": "✅ Excelente estrategia. El modelo híbrido equilibra eficiencia y soberanía de datos. La LOPDP Art. 49 permite transferencia internacional si hay garantías adecuadas; para datos sensibles (Art. 23) se requiere mayor cautela. El MINTEL y la Contraloría General valorarán positivamente esta gestión prudente que optimiza el presupuesto público.",
+        "educationalFeedback": "✅ Excelente estrategia. El modelo híbrido equilibra eficiencia y soberanía de datos. La LOPDP Art. 49 permite transferencia internacional si hay garantías adecuadas; para datos sensibles (Art. 23) se requiere mayor cautela. El Ministerio de Infraestructura y Tecnología y la Contraloría General valorarán positivamente esta gestión prudente que optimiza el presupuesto público.",
         "isCorrect": true,
-        "legalReference": "MINTEL Plan Gobierno Digital, LOPDP Art. 23, 49, LOSNCP"
+        "legalReference": "Ministerio de Infraestructura y Tecnología Plan Gobierno Digital, LOPDP Art. 23, 49, LOSNCP"
       }
     ]
   }

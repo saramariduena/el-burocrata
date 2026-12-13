@@ -115,14 +115,14 @@
       },
       {
         "id": "EC002-C",
-        "text": "Denunciar al SNAP y en el portal de denuncias de la Contraloría General",
+        "text": "Denunciar a la Secretaría General de la Administración Pública y en el portal de denuncias de la Contraloría General",
         "delta": {
           "legality": 18,
           "institutionalReputation": 14,
           "citizenSatisfaction": 10
         },
         "xpReward": 50,
-        "educationalFeedback": "✅ Correcto. La Contraloría General tiene portal de denuncias ciudadanas y el SNAP supervisa la gestión institucional. La LOSEP Art. 83 protege a los servidores que denuncian de buena fe. El CPCCS también puede iniciar investigaciones sobre procesos de contratación sospechosos.",
+        "educationalFeedback": "✅ Correcto. La Contraloría General tiene portal de denuncias ciudadanas y la Secretaría General de la Administración Pública supervisa la gestión institucional. La LOSEP Art. 83 protege a los servidores que denuncian de buena fe. El CPCCS también puede iniciar investigaciones sobre procesos de contratación sospechosos.",
         "isCorrect": true,
         "legalReference": "LOSEP Art. 83, Ley Orgánica de la Contraloría, Ley CPCCS"
       },
@@ -185,7 +185,7 @@
       },
       {
         "id": "EC003-C",
-        "text": "Reportar el pedido al Tribunal Contencioso Electoral y al SNAP",
+        "text": "Reportar el pedido al Tribunal Contencioso Electoral y a la Secretaría General de la Administración Pública",
         "delta": {
           "legality": 22,
           "institutionalReputation": 18,

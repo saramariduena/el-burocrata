@@ -1,7 +1,7 @@
 [
   {
     "id": "CS001",
-    "title": "Ataque de phishing a funcionarios del SNAP",
+    "title": "Ataque de phishing a funcionarios de la Secretaría General de la Administración Pública",
     "description": "Varios funcionarios del Servicio Nacional de Atención Ciudadana recibieron correos falsos suplantando al departamento de TI pidiendo sus contraseñas. Tres ya las entregaron. Los sistemas están comprometidos.",
     "category": "cybersecurity",
     "npcId": "minister-001",
@@ -24,9 +24,9 @@
           "budget": -8
         },
         "xpReward": 50,
-        "educationalFeedback": "Respuesta correcta de contención. Ante credenciales comprometidas, la acción inmediata es invalidarlas y activar MFA. El COIP Art. 229 tipifica el acceso no autorizado a sistemas informáticos como delito. Reportar a EcuCERT (Ecuador CERT, adscrito al MINTEL) activa el apoyo técnico del Estado ecuatoriano para la respuesta.",
+        "educationalFeedback": "Respuesta correcta de contención. Ante credenciales comprometidas, la acción inmediata es invalidarlas y activar MFA. El COIP Art. 229 tipifica el acceso no autorizado a sistemas informáticos como delito. Reportar a EcuCERT (Ecuador CERT, adscrito al Ministerio de Infraestructura y Tecnología) activa el apoyo técnico del Estado ecuatoriano para la respuesta.",
         "isCorrect": true,
-        "legalReference": "COIP Art. 229, MINTEL Resolución EcuCERT"
+        "legalReference": "COIP Art. 229, Ministerio de Infraestructura y Tecnología Resolución EcuCERT"
       },
       {
         "id": "CS001-B",
@@ -50,9 +50,9 @@
           "citizenSatisfaction": 3
         },
         "xpReward": 30,
-        "educationalFeedback": "Parcialmente correcto. La comunicación interna es necesaria pero insuficiente. Primero debes contener el incidente activo (cambio de credenciales) y luego comunicar. El Esquema Gubernamental de Seguridad de la Información (EGSI) emitido por MINTEL establece el orden correcto de respuesta.",
+        "educationalFeedback": "Parcialmente correcto. La comunicación interna es necesaria pero insuficiente. Primero debes contener el incidente activo (cambio de credenciales) y luego comunicar. El Esquema Gubernamental de Seguridad de la Información (EGSI) emitido por Ministerio de Infraestructura y Tecnología establece el orden correcto de respuesta.",
         "isCorrect": false,
-        "legalReference": "MINTEL EGSI, COIP Art. 229"
+        "legalReference": "Ministerio de Infraestructura y Tecnología EGSI, COIP Art. 229"
       },
       {
         "id": "CS001-D",
@@ -64,9 +64,9 @@
           "citizenSatisfaction": 5
         },
         "xpReward": 70,
-        "educationalFeedback": "✅ Respuesta modelo. El EGSI (Esquema Gubernamental de Seguridad de la Información del Ecuador, MINTEL 2014 actualizado 2019) establece el protocolo: Contener → Erradicar → Recuperar → Notificar. EcuCERT es el equipo de respuesta nacional. El COIP Art. 229 y 230 tipifican estos delitos informáticos con penas de 1 a 3 años.",
+        "educationalFeedback": "✅ Respuesta modelo. El EGSI (Esquema Gubernamental de Seguridad de la Información del Ecuador, Ministerio de Infraestructura y Tecnología 2014 actualizado 2019) establece el protocolo: Contener → Erradicar → Recuperar → Notificar. EcuCERT es el equipo de respuesta nacional. El COIP Art. 229 y 230 tipifican estos delitos informáticos con penas de 1 a 3 años.",
         "isCorrect": true,
-        "legalReference": "COIP Art. 229, 230, MINTEL EGSI, EcuCERT"
+        "legalReference": "COIP Art. 229, 230, Ministerio de Infraestructura y Tecnología EGSI, EcuCERT"
       }
     ]
   },
@@ -107,9 +107,9 @@
           "institutionalReputation": -8
         },
         "xpReward": 15,
-        "educationalFeedback": "Incompleto. No reconocer desincentiva la divulgación responsable futura. Ecuador no tiene aún programa formal de Bug Bounty gubernamental, pero el MINTEL y EcuCERT promueven la divulgación coordinada. Silenciar el reporte cuando ya hubo exposición potencial puede igualmente activar obligaciones de notificación de la LOPDP Art. 42.",
+        "educationalFeedback": "Incompleto. No reconocer desincentiva la divulgación responsable futura. Ecuador no tiene aún programa formal de Bug Bounty gubernamental, pero el Ministerio de Infraestructura y Tecnología y EcuCERT promueven la divulgación coordinada. Silenciar el reporte cuando ya hubo exposición potencial puede igualmente activar obligaciones de notificación de la LOPDP Art. 42.",
         "isCorrect": false,
-        "legalReference": "LOPDP Art. 42, MINTEL EcuCERT"
+        "legalReference": "LOPDP Art. 42, Ministerio de Infraestructura y Tecnología EcuCERT"
       },
       {
         "id": "CS002-C",
@@ -179,9 +179,9 @@
           "citizenSatisfaction": 5
         },
         "xpReward": 70,
-        "educationalFeedback": "✅ Correcto. La resiliencia depende de backups aislados. Reportar a EcuCERT activa el equipo de respuesta del MINTEL. La Fiscalía debe conocer el caso pues el COIP Art. 232 tipifica los ataques a infraestructura crítica de información (sistemas de salud pública) con penas de 7 a 10 años.",
+        "educationalFeedback": "✅ Correcto. La resiliencia depende de backups aislados. Reportar a EcuCERT activa el equipo de respuesta del Ministerio de Infraestructura y Tecnología. La Fiscalía debe conocer el caso pues el COIP Art. 232 tipifica los ataques a infraestructura crítica de información (sistemas de salud pública) con penas de 7 a 10 años.",
         "isCorrect": true,
-        "legalReference": "COIP Art. 232, MINTEL EcuCERT, EGSI"
+        "legalReference": "COIP Art. 232, Ministerio de Infraestructura y Tecnología EcuCERT, EGSI"
       },
       {
         "id": "CS003-C",
@@ -206,9 +206,9 @@
           "citizenSatisfaction": 8
         },
         "xpReward": 80,
-        "educationalFeedback": "✅ Excelente respuesta integral. La pericia forense digital es necesaria para la investigación penal bajo el COIP Art. 232 y 500 (delitos informáticos). La Fiscalía General del Estado puede solicitar colaboración técnica de ARCOTEL y EcuCERT. Revisar backups (regla 3-2-1) cumple con el EGSI del MINTEL.",
+        "educationalFeedback": "✅ Excelente respuesta integral. La pericia forense digital es necesaria para la investigación penal bajo el COIP Art. 232 y 500 (delitos informáticos). La Fiscalía General del Estado puede solicitar colaboración técnica de ARCOTEL y EcuCERT. Revisar backups (regla 3-2-1) cumple con el EGSI del Ministerio de Infraestructura y Tecnología.",
         "isCorrect": true,
-        "legalReference": "COIP Art. 232, 500, MINTEL EGSI, ARCOTEL, EcuCERT"
+        "legalReference": "COIP Art. 232, 500, Ministerio de Infraestructura y Tecnología EGSI, ARCOTEL, EcuCERT"
       }
     ]
   },
@@ -223,7 +223,7 @@
     "tags": [
       "contraseñas",
       "EGSI",
-      "MINTEL",
+      "Ministerio de Infraestructura y Tecnología",
       "gestión-accesos",
       "LOSEP"
     ],
@@ -237,9 +237,9 @@
           "budget": -5
         },
         "xpReward": 40,
-        "educationalFeedback": "✅ Correcto. El EGSI (Esquema Gubernamental de Seguridad de la Información, MINTEL) establece controles obligatorios para la gestión de accesos en entidades públicas. El uso de contraseñas seguras es un control A.9 del EGSI. La adopción obligatoria garantiza cumplimiento de la normativa técnica.",
+        "educationalFeedback": "✅ Correcto. El EGSI (Esquema Gubernamental de Seguridad de la Información, Ministerio de Infraestructura y Tecnología) establece controles obligatorios para la gestión de accesos en entidades públicas. El uso de contraseñas seguras es un control A.9 del EGSI. La adopción obligatoria garantiza cumplimiento de la normativa técnica.",
         "isCorrect": true,
-        "legalReference": "MINTEL EGSI Control A.9, LOSEP Art. 22"
+        "legalReference": "Ministerio de Infraestructura y Tecnología EGSI Control A.9, LOSEP Art. 22"
       },
       {
         "id": "CS004-B",
@@ -249,9 +249,9 @@
           "institutionalReputation": 2
         },
         "xpReward": 10,
-        "educationalFeedback": "❌ Insuficiente. El EGSI es de cumplimiento obligatorio para las instituciones del sector público ecuatoriano (MINTEL Resolución). Las circulares voluntarias no cumplen con el control A.9. La LOSEP Art. 22 obliga a los servidores públicos a cumplir las disposiciones institucionales.",
+        "educationalFeedback": "❌ Insuficiente. El EGSI es de cumplimiento obligatorio para las instituciones del sector público ecuatoriano (Ministerio de Infraestructura y Tecnología Resolución). Las circulares voluntarias no cumplen con el control A.9. La LOSEP Art. 22 obliga a los servidores públicos a cumplir las disposiciones institucionales.",
         "isCorrect": false,
-        "legalReference": "MINTEL EGSI, LOSEP Art. 22"
+        "legalReference": "Ministerio de Infraestructura y Tecnología EGSI, LOSEP Art. 22"
       },
       {
         "id": "CS004-C",
@@ -262,9 +262,9 @@
           "budget": -10
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Excelente. El EGSI incluye controles para autenticación robusta. MFA + gestor de contraseñas es la combinación recomendada. ARCOTEL y el MINTEL promueven el MFA para sistemas gubernamentales críticos. Reduce el 99% del riesgo de compromisos por credenciales según estudios de ciberseguridad.",
+        "educationalFeedback": "✅ Excelente. El EGSI incluye controles para autenticación robusta. MFA + gestor de contraseñas es la combinación recomendada. ARCOTEL y el Ministerio de Infraestructura y Tecnología promueven el MFA para sistemas gubernamentales críticos. Reduce el 99% del riesgo de compromisos por credenciales según estudios de ciberseguridad.",
         "isCorrect": true,
-        "legalReference": "MINTEL EGSI, ARCOTEL Resoluciones"
+        "legalReference": "Ministerio de Infraestructura y Tecnología EGSI, ARCOTEL Resoluciones"
       },
       {
         "id": "CS004-D",
@@ -277,7 +277,7 @@
         "xpReward": 5,
         "educationalFeedback": "❌ Incumplimiento del EGSI. El Esquema Gubernamental de Seguridad de la Información no es optativo — su cumplimiento es obligatorio para todas las entidades del sector público. Rechazar herramientas necesarias por costo cuando el EGSI las exige genera responsabilidad ante la Contraloría General del Estado.",
         "isCorrect": false,
-        "legalReference": "MINTEL EGSI, Ley Orgánica de la Contraloría General Art. 39"
+        "legalReference": "Ministerio de Infraestructura y Tecnología EGSI, Ley Orgánica de la Contraloría General Art. 39"
       }
     ]
   },
@@ -320,9 +320,9 @@
           "budget": -8
         },
         "xpReward": 55,
-        "educationalFeedback": "✅ Correcto. Solucionar la causa raíz con una alternativa segura cumple con el EGSI del MINTEL y la LOPDP. La plataforma institucional debe garantizar cifrado y mantener los datos en servidores bajo control estatal ecuatoriano. La LOPDP Art. 37 exige que los responsables implementen medidas técnicas de seguridad.",
+        "educationalFeedback": "✅ Correcto. Solucionar la causa raíz con una alternativa segura cumple con el EGSI del Ministerio de Infraestructura y Tecnología y la LOPDP. La plataforma institucional debe garantizar cifrado y mantener los datos en servidores bajo control estatal ecuatoriano. La LOPDP Art. 37 exige que los responsables implementen medidas técnicas de seguridad.",
         "isCorrect": true,
-        "legalReference": "LOSEP Art. 24 lit. g), LOPDP Art. 15, 37, MINTEL EGSI"
+        "legalReference": "LOSEP Art. 24 lit. g), LOPDP Art. 15, 37, Ministerio de Infraestructura y Tecnología EGSI"
       },
       {
         "id": "CS005-C",
