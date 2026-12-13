@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { useGameStore } from '@/store/gameStore';
 import { useIsMobile } from '@/hooks/useIsMobile';
 import { getTodayScores, clearToday, type ScoreEntry } from '@/utils/leaderboard';
+import { sharedEnabled, fetchSharedToday } from '@/utils/sharedRanking';
 import { sound } from '@/utils/sound';
 import { SoundToggle } from '@/components/ui/SoundToggle';
 import type { Difficulty } from '@/types';
@@ -47,6 +48,9 @@ export function MainMenu() {
   function openRanking() {
     setRanking(getTodayScores());
     setStep('ranking');
+    if (sharedEnabled()) {
+      fetchSharedToday().then((shared) => { if (shared && shared.length) setRanking(shared); });
+    }
   }
 
   if (step === 'ranking') return (

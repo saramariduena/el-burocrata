@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { useGameStore } from '@/store/gameStore';
 import { computeFinalScore, getLetterGrade } from '@/utils/statistics';
 import { addScore, getTodayScores, type ScoreEntry } from '@/utils/leaderboard';
+import { sharedEnabled, submitShared, fetchSharedToday } from '@/utils/sharedRanking';
 import type { Difficulty } from '@/types';
 
 const LAST_KEY = 'el-burocrata-ranking-last';
@@ -21,32 +22,41 @@ export function GameOverScreen() {
   const initGame  = useGameStore((s) => s.initGame);
 
   const [ranking, setRanking] = useState<ScoreEntry[]>([]);
+  const [isShared, setIsShared] = useState(false);
 
   const victory = save?.isVictory === true;
   const score   = save ? computeFinalScore(save.statistics) : 0;
   const grade   = getLetterGrade(score);
   const color   = victory ? '#22c55e' : '#ef4444';
 
-  // Guarda el puntaje en el ranking diario (una sola vez por partida).
+  // Guarda el puntaje (local y, si está configurado, compartido entre dispositivos).
   useEffect(() => {
     if (!save || !save.isGameOver) return;
     const gameId = save.createdAt;
     let already = '';
     try { already = localStorage.getItem(LAST_KEY) ?? ''; } catch { /* sin localStorage */ }
-    if (already === gameId) {
-      setRanking(getTodayScores());
-      return;
-    }
-    const list = addScore({
+    const entry = {
       name: save.playerName,
       score,
       grade,
       cases: save.statistics.totalCasesResolved,
       correct: save.statistics.correctDecisions,
       difficulty: save.difficulty,
-    });
-    try { localStorage.setItem(LAST_KEY, gameId); } catch { /* sin localStorage */ }
-    setRanking(list);
+    };
+    if (already !== gameId) {
+      addScore(entry);
+      try { localStorage.setItem(LAST_KEY, gameId); } catch { /* sin localStorage */ }
+      if (sharedEnabled()) submitShared(entry);
+    }
+    let cancelled = false;
+    (async () => {
+      setRanking(getTodayScores());
+      if (sharedEnabled()) {
+        const shared = await fetchSharedToday();
+        if (!cancelled && shared && shared.length) { setRanking(shared); setIsShared(true); }
+      }
+    })();
+    return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -117,7 +127,7 @@ export function GameOverScreen() {
           <div style={{ padding: 16, background: '#0f172a', borderRadius: 16, border: '1px solid #334155', marginBottom: 20 }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 }}>
               <div style={{ fontSize: 13, fontWeight: 800, color: '#facc15', letterSpacing: 1 }}>🏆 RANKING DE HOY</div>
-              <div style={{ fontSize: 10, color: '#64748b' }}>se reinicia cada día</div>
+              <div style={{ fontSize: 10, color: '#64748b' }}>{isShared ? 'de toda la clase · se reinicia cada día' : 'se reinicia cada día'}</div>
             </div>
             {ranking.length === 0 ? (
               <div style={{ fontSize: 12, color: '#64748b', textAlign: 'center', padding: '8px 0' }}>Sé el primero en el ranking de hoy</div>
