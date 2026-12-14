@@ -8,7 +8,8 @@ import type { ScoreEntry } from './leaderboard';
 import { todayKey } from './leaderboard';
 
 const URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 const TABLE = 'ranking';
 
 export function sharedEnabled(): boolean {
